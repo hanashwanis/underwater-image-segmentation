@@ -1,0 +1,228 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736620,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 29,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.890Z",
+            "updatedAt": "2024-03-01T12:56:51.890Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150109346,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.891Z",
+            "updatedAt": "2024-03-01T12:56:51.891Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        401,
+                        138
+                    ],
+                    [
+                        401,
+                        136
+                    ],
+                    [
+                        398,
+                        132
+                    ],
+                    [
+                        398,
+                        128
+                    ],
+                    [
+                        389,
+                        121
+                    ],
+                    [
+                        386,
+                        117
+                    ],
+                    [
+                        378,
+                        114
+                    ],
+                    [
+                        376,
+                        105
+                    ],
+                    [
+                        373,
+                        101
+                    ],
+                    [
+                        371,
+                        101
+                    ],
+                    [
+                        369,
+                        104
+                    ],
+                    [
+                        369,
+                        109
+                    ],
+                    [
+                        373,
+                        116
+                    ],
+                    [
+                        380,
+                        122
+                    ],
+                    [
+                        387,
+                        125
+                    ],
+                    [
+                        392,
+                        133
+                    ],
+                    [
+                        399,
+                        138
+                    ],
+                    [
+                        401,
+                        138
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150109347,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.891Z",
+            "updatedAt": "2024-03-01T12:56:51.891Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        369,
+                        101
+                    ],
+                    [
+                        401,
+                        138
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150109348,
+            "classId": 6532748,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.891Z",
+            "updatedAt": "2024-03-01T12:56:51.891Z",
+            "tags": [],
+            "classTitle": "trash metal",
+            "points": {
+                "exterior": [
+                    [
+                        368,
+                        81
+                    ],
+                    [
+                        375,
+                        76
+                    ],
+                    [
+                        380,
+                        76
+                    ],
+                    [
+                        380,
+                        72
+                    ],
+                    [
+                        369,
+                        62
+                    ],
+                    [
+                        362,
+                        59
+                    ],
+                    [
+                        357,
+                        59
+                    ],
+                    [
+                        354,
+                        64
+                    ],
+                    [
+                        351,
+                        65
+                    ],
+                    [
+                        349,
+                        68
+                    ],
+                    [
+                        358,
+                        78
+                    ],
+                    [
+                        361,
+                        80
+                    ],
+                    [
+                        368,
+                        81
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150109349,
+            "classId": 6532748,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.892Z",
+            "updatedAt": "2024-03-01T12:56:51.892Z",
+            "tags": [],
+            "classTitle": "trash metal",
+            "points": {
+                "exterior": [
+                    [
+                        349,
+                        59
+                    ],
+                    [
+                        380,
+                        81
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,94 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735325,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 125,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:24.271Z",
+            "updatedAt": "2024-03-01T12:55:24.271Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150104858,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:24.271Z",
+            "updatedAt": "2024-03-01T12:55:24.271Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        428,
+                        163
+                    ],
+                    [
+                        431,
+                        131
+                    ],
+                    [
+                        430,
+                        24
+                    ],
+                    [
+                        433,
+                        17
+                    ],
+                    [
+                        436,
+                        0
+                    ],
+                    [
+                        479,
+                        1
+                    ],
+                    [
+                        479,
+                        269
+                    ],
+                    [
+                        427,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150104859,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:24.272Z",
+            "updatedAt": "2024-03-01T12:55:24.272Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        427,
+                        0
+                    ],
+                    [
+                        479,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+UNDERWATER IMAGE SEGMENTATION PROJECT
+=====================================
+
+Dataset
+-------
+Train Images : 6065
+Train Masks  : 6065
+
+Validation Images : 1147
+Validation Masks  : 1147
+
+Classes : 4 (0,1,2,3)
+
+Hyperparameters
+---------------
+Image Size : 256 x 256
+Batch Size : 16
+Learning Rate : 0.0001
+Loss Function : CrossEntropyLoss
+Optimizer : Adam
+Epochs : 50
+
+====================================================
+FINAL RESULTS
+====================================================
+
+UNet (50 Epochs)
+----------------
+Loss       : 0.0191
+Accuracy   : 0.9674
+IoU        : 0.5338
+Dice       : 0.6620
+Precision  : 0.9674
+Recall     : 0.9674
+F1 Score   : 0.9674
+
+GhostUNet (50 Epochs)
+---------------------
+Loss       : 0.0220
+Accuracy   : 0.9623
+IoU        : 0.4904
+Dice       : 0.6198
+Precision  : 0.9623
+Recall     : 0.9623
+F1 Score   : 0.9623
+
+HalfUNet (50 Epochs)
+--------------------
+Loss       : 0.0179
+Accuracy   : 0.9649
+IoU        : 0.5120
+Dice       : 0.6330
+Precision  : 0.9649
+Recall     : 0.9649
+F1 Score   : 0.9649
+
+Attention GhostUNet++ (50 Epochs)
+--------------------------------
+Loss       : 0.0219
+Accuracy   : 0.9505
+IoU        : 0.3981
+Dice       : 0.5020
+Precision  : 0.9505
+Recall     : 0.9505
+F1 Score   : 0.9505

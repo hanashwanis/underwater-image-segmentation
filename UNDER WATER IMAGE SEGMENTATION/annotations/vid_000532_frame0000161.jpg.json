@@ -1,0 +1,256 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18733905,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 532,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:42.158Z",
+            "updatedAt": "2024-03-01T12:53:42.158Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150099978,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:42.159Z",
+            "updatedAt": "2024-03-01T12:53:42.159Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        59,
+                        233
+                    ],
+                    [
+                        65,
+                        229
+                    ],
+                    [
+                        69,
+                        223
+                    ],
+                    [
+                        85,
+                        220
+                    ],
+                    [
+                        90,
+                        215
+                    ],
+                    [
+                        89,
+                        211
+                    ],
+                    [
+                        82,
+                        207
+                    ],
+                    [
+                        68,
+                        206
+                    ],
+                    [
+                        58,
+                        202
+                    ],
+                    [
+                        55,
+                        200
+                    ],
+                    [
+                        55,
+                        196
+                    ],
+                    [
+                        58,
+                        192
+                    ],
+                    [
+                        59,
+                        187
+                    ],
+                    [
+                        56,
+                        185
+                    ],
+                    [
+                        53,
+                        191
+                    ],
+                    [
+                        49,
+                        194
+                    ],
+                    [
+                        46,
+                        199
+                    ],
+                    [
+                        46,
+                        208
+                    ],
+                    [
+                        51,
+                        214
+                    ],
+                    [
+                        47,
+                        215
+                    ],
+                    [
+                        45,
+                        217
+                    ],
+                    [
+                        45,
+                        220
+                    ],
+                    [
+                        47,
+                        225
+                    ],
+                    [
+                        51,
+                        228
+                    ],
+                    [
+                        56,
+                        229
+                    ],
+                    [
+                        59,
+                        233
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150099979,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:42.159Z",
+            "updatedAt": "2024-03-01T12:53:42.159Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        45,
+                        185
+                    ],
+                    [
+                        90,
+                        233
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150099980,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:42.160Z",
+            "updatedAt": "2024-03-01T12:53:42.160Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        21,
+                        268
+                    ],
+                    [
+                        21,
+                        261
+                    ],
+                    [
+                        18,
+                        251
+                    ],
+                    [
+                        17,
+                        243
+                    ],
+                    [
+                        18,
+                        239
+                    ],
+                    [
+                        27,
+                        232
+                    ],
+                    [
+                        42,
+                        233
+                    ],
+                    [
+                        48,
+                        244
+                    ],
+                    [
+                        50,
+                        251
+                    ],
+                    [
+                        55,
+                        267
+                    ],
+                    [
+                        55,
+                        269
+                    ],
+                    [
+                        22,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150099981,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:42.161Z",
+            "updatedAt": "2024-03-01T12:53:42.161Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        17,
+                        232
+                    ],
+                    [
+                        55,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

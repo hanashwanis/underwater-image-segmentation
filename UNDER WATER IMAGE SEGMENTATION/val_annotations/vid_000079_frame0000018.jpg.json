@@ -1,0 +1,158 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740303,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 79,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:11.207Z",
+            "updatedAt": "2024-03-01T13:01:11.207Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150123884,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:11.209Z",
+            "updatedAt": "2024-03-01T13:01:11.209Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        378,
+                        191
+                    ],
+                    [
+                        379,
+                        189
+                    ],
+                    [
+                        387,
+                        188
+                    ],
+                    [
+                        391,
+                        185
+                    ],
+                    [
+                        391,
+                        179
+                    ],
+                    [
+                        392,
+                        174
+                    ],
+                    [
+                        394,
+                        173
+                    ],
+                    [
+                        395,
+                        164
+                    ],
+                    [
+                        393,
+                        139
+                    ],
+                    [
+                        387,
+                        131
+                    ],
+                    [
+                        380,
+                        129
+                    ],
+                    [
+                        369,
+                        129
+                    ],
+                    [
+                        359,
+                        132
+                    ],
+                    [
+                        351,
+                        132
+                    ],
+                    [
+                        347,
+                        135
+                    ],
+                    [
+                        345,
+                        141
+                    ],
+                    [
+                        345,
+                        163
+                    ],
+                    [
+                        347,
+                        169
+                    ],
+                    [
+                        347,
+                        182
+                    ],
+                    [
+                        351,
+                        186
+                    ],
+                    [
+                        360,
+                        189
+                    ],
+                    [
+                        361,
+                        191
+                    ],
+                    [
+                        376,
+                        189
+                    ],
+                    [
+                        378,
+                        191
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123885,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:11.210Z",
+            "updatedAt": "2024-03-01T13:01:11.210Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        345,
+                        129
+                    ],
+                    [
+                        395,
+                        191
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

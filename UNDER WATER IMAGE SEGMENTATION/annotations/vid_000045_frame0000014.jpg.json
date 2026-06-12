@@ -1,0 +1,98 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734236,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 45,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.272Z",
+            "updatedAt": "2024-03-01T12:54:05.272Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150101059,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.273Z",
+            "updatedAt": "2024-03-01T12:54:05.273Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        407,
+                        257
+                    ],
+                    [
+                        408,
+                        243
+                    ],
+                    [
+                        417,
+                        229
+                    ],
+                    [
+                        422,
+                        227
+                    ],
+                    [
+                        436,
+                        227
+                    ],
+                    [
+                        447,
+                        238
+                    ],
+                    [
+                        448,
+                        254
+                    ],
+                    [
+                        447,
+                        269
+                    ],
+                    [
+                        402,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101060,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.273Z",
+            "updatedAt": "2024-03-01T12:54:05.273Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        402,
+                        227
+                    ],
+                    [
+                        448,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

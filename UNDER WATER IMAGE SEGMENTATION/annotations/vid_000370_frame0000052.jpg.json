@@ -1,0 +1,236 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736546,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 370,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:45.989Z",
+            "updatedAt": "2024-03-01T12:56:45.989Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150109126,
+            "classId": 6532749,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:45.990Z",
+            "updatedAt": "2024-03-01T12:56:45.990Z",
+            "tags": [],
+            "classTitle": "trash paper",
+            "points": {
+                "exterior": [
+                    [
+                        204,
+                        189
+                    ],
+                    [
+                        213,
+                        188
+                    ],
+                    [
+                        219,
+                        183
+                    ],
+                    [
+                        221,
+                        183
+                    ],
+                    [
+                        221,
+                        181
+                    ],
+                    [
+                        201,
+                        181
+                    ],
+                    [
+                        199,
+                        186
+                    ],
+                    [
+                        202,
+                        189
+                    ],
+                    [
+                        204,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150109127,
+            "classId": 6532749,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:45.991Z",
+            "updatedAt": "2024-03-01T12:56:45.991Z",
+            "tags": [],
+            "classTitle": "trash paper",
+            "points": {
+                "exterior": [
+                    [
+                        199,
+                        181
+                    ],
+                    [
+                        221,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150109128,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:45.991Z",
+            "updatedAt": "2024-03-01T12:56:45.991Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        331,
+                        60
+                    ],
+                    [
+                        335,
+                        58
+                    ],
+                    [
+                        336,
+                        50
+                    ],
+                    [
+                        346,
+                        40
+                    ],
+                    [
+                        342,
+                        35
+                    ],
+                    [
+                        349,
+                        32
+                    ],
+                    [
+                        352,
+                        29
+                    ],
+                    [
+                        353,
+                        25
+                    ],
+                    [
+                        357,
+                        22
+                    ],
+                    [
+                        358,
+                        16
+                    ],
+                    [
+                        363,
+                        12
+                    ],
+                    [
+                        365,
+                        8
+                    ],
+                    [
+                        365,
+                        4
+                    ],
+                    [
+                        361,
+                        2
+                    ],
+                    [
+                        356,
+                        3
+                    ],
+                    [
+                        348,
+                        11
+                    ],
+                    [
+                        344,
+                        23
+                    ],
+                    [
+                        340,
+                        27
+                    ],
+                    [
+                        338,
+                        34
+                    ],
+                    [
+                        335,
+                        38
+                    ],
+                    [
+                        335,
+                        42
+                    ],
+                    [
+                        326,
+                        57
+                    ],
+                    [
+                        328,
+                        60
+                    ],
+                    [
+                        331,
+                        60
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150109129,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:45.993Z",
+            "updatedAt": "2024-03-01T12:56:45.993Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        326,
+                        2
+                    ],
+                    [
+                        365,
+                        60
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,130 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737507,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 112,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:54.971Z",
+            "updatedAt": "2024-03-01T12:57:54.971Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150112400,
+            "classId": 6532747,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:54.972Z",
+            "updatedAt": "2024-03-01T12:57:54.972Z",
+            "tags": [],
+            "classTitle": "trash fishing gear",
+            "points": {
+                "exterior": [
+                    [
+                        270,
+                        220
+                    ],
+                    [
+                        275,
+                        216
+                    ],
+                    [
+                        277,
+                        211
+                    ],
+                    [
+                        275,
+                        198
+                    ],
+                    [
+                        268,
+                        192
+                    ],
+                    [
+                        263,
+                        182
+                    ],
+                    [
+                        257,
+                        176
+                    ],
+                    [
+                        250,
+                        172
+                    ],
+                    [
+                        244,
+                        172
+                    ],
+                    [
+                        238,
+                        166
+                    ],
+                    [
+                        234,
+                        167
+                    ],
+                    [
+                        231,
+                        172
+                    ],
+                    [
+                        233,
+                        184
+                    ],
+                    [
+                        239,
+                        197
+                    ],
+                    [
+                        251,
+                        216
+                    ],
+                    [
+                        256,
+                        219
+                    ],
+                    [
+                        270,
+                        220
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150112401,
+            "classId": 6532747,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:54.973Z",
+            "updatedAt": "2024-03-01T12:57:54.973Z",
+            "tags": [],
+            "classTitle": "trash fishing gear",
+            "points": {
+                "exterior": [
+                    [
+                        231,
+                        166
+                    ],
+                    [
+                        277,
+                        220
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

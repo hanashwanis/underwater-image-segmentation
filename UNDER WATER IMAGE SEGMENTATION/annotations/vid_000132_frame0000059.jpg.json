@@ -1,0 +1,114 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736444,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 132,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:39.893Z",
+            "updatedAt": "2024-03-01T12:56:39.893Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150108736,
+            "classId": 6532741,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:39.894Z",
+            "updatedAt": "2024-03-01T12:56:39.894Z",
+            "tags": [],
+            "classTitle": "animal shells",
+            "points": {
+                "exterior": [
+                    [
+                        73,
+                        215
+                    ],
+                    [
+                        78,
+                        212
+                    ],
+                    [
+                        78,
+                        208
+                    ],
+                    [
+                        76,
+                        204
+                    ],
+                    [
+                        85,
+                        201
+                    ],
+                    [
+                        87,
+                        198
+                    ],
+                    [
+                        86,
+                        193
+                    ],
+                    [
+                        84,
+                        191
+                    ],
+                    [
+                        61,
+                        195
+                    ],
+                    [
+                        56,
+                        199
+                    ],
+                    [
+                        56,
+                        212
+                    ],
+                    [
+                        59,
+                        214
+                    ],
+                    [
+                        73,
+                        215
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150108737,
+            "classId": 6532741,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:39.894Z",
+            "updatedAt": "2024-03-01T12:56:39.894Z",
+            "tags": [],
+            "classTitle": "animal shells",
+            "points": {
+                "exterior": [
+                    [
+                        56,
+                        191
+                    ],
+                    [
+                        87,
+                        215
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

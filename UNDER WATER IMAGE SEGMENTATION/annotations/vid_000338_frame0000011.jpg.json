@@ -1,0 +1,98 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736616,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 338,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.887Z",
+            "updatedAt": "2024-03-01T12:56:51.887Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150109336,
+            "classId": 6532751,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.888Z",
+            "updatedAt": "2024-03-01T12:56:51.888Z",
+            "tags": [],
+            "classTitle": "trash rubber",
+            "points": {
+                "exterior": [
+                    [
+                        44,
+                        231
+                    ],
+                    [
+                        49,
+                        226
+                    ],
+                    [
+                        48,
+                        218
+                    ],
+                    [
+                        46,
+                        216
+                    ],
+                    [
+                        37,
+                        216
+                    ],
+                    [
+                        33,
+                        221
+                    ],
+                    [
+                        33,
+                        226
+                    ],
+                    [
+                        37,
+                        230
+                    ],
+                    [
+                        44,
+                        231
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150109337,
+            "classId": 6532751,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:51.888Z",
+            "updatedAt": "2024-03-01T12:56:51.888Z",
+            "tags": [],
+            "classTitle": "trash rubber",
+            "points": {
+                "exterior": [
+                    [
+                        33,
+                        216
+                    ],
+                    [
+                        49,
+                        231
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

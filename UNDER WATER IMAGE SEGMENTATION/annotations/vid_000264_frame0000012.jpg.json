@@ -1,0 +1,150 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734895,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 264,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:52.115Z",
+            "updatedAt": "2024-03-01T12:54:52.115Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150103356,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:52.115Z",
+            "updatedAt": "2024-03-01T12:54:52.115Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        339,
+                        218
+                    ],
+                    [
+                        377,
+                        212
+                    ],
+                    [
+                        416,
+                        202
+                    ],
+                    [
+                        425,
+                        198
+                    ],
+                    [
+                        430,
+                        193
+                    ],
+                    [
+                        430,
+                        184
+                    ],
+                    [
+                        411,
+                        155
+                    ],
+                    [
+                        401,
+                        146
+                    ],
+                    [
+                        393,
+                        146
+                    ],
+                    [
+                        384,
+                        150
+                    ],
+                    [
+                        368,
+                        153
+                    ],
+                    [
+                        361,
+                        156
+                    ],
+                    [
+                        349,
+                        156
+                    ],
+                    [
+                        341,
+                        158
+                    ],
+                    [
+                        317,
+                        173
+                    ],
+                    [
+                        310,
+                        184
+                    ],
+                    [
+                        311,
+                        189
+                    ],
+                    [
+                        316,
+                        194
+                    ],
+                    [
+                        320,
+                        212
+                    ],
+                    [
+                        322,
+                        215
+                    ],
+                    [
+                        327,
+                        218
+                    ],
+                    [
+                        339,
+                        218
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150103357,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:52.115Z",
+            "updatedAt": "2024-03-01T12:54:52.115Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        310,
+                        146
+                    ],
+                    [
+                        430,
+                        218
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

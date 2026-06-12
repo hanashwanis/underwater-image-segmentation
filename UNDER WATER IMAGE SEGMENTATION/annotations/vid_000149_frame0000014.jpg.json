@@ -1,0 +1,158 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18733512,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 149,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:15.560Z",
+            "updatedAt": "2024-03-01T12:53:15.560Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150098612,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:15.560Z",
+            "updatedAt": "2024-03-01T12:53:15.560Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        1,
+                        219
+                    ],
+                    [
+                        7,
+                        226
+                    ],
+                    [
+                        11,
+                        234
+                    ],
+                    [
+                        16,
+                        239
+                    ],
+                    [
+                        20,
+                        247
+                    ],
+                    [
+                        20,
+                        252
+                    ],
+                    [
+                        27,
+                        259
+                    ],
+                    [
+                        29,
+                        259
+                    ],
+                    [
+                        36,
+                        267
+                    ],
+                    [
+                        41,
+                        275
+                    ],
+                    [
+                        49,
+                        279
+                    ],
+                    [
+                        60,
+                        289
+                    ],
+                    [
+                        68,
+                        285
+                    ],
+                    [
+                        74,
+                        285
+                    ],
+                    [
+                        79,
+                        288
+                    ],
+                    [
+                        82,
+                        308
+                    ],
+                    [
+                        88,
+                        312
+                    ],
+                    [
+                        90,
+                        316
+                    ],
+                    [
+                        90,
+                        322
+                    ],
+                    [
+                        95,
+                        333
+                    ],
+                    [
+                        93,
+                        344
+                    ],
+                    [
+                        88,
+                        349
+                    ],
+                    [
+                        84,
+                        359
+                    ],
+                    [
+                        0,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150098613,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:15.560Z",
+            "updatedAt": "2024-03-01T12:53:15.560Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        219
+                    ],
+                    [
+                        95,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

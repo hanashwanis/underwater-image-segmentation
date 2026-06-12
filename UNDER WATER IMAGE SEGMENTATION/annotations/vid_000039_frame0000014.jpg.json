@@ -1,0 +1,300 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735492,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 39,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.205Z",
+            "updatedAt": "2024-03-01T12:55:34.205Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150105464,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.206Z",
+            "updatedAt": "2024-03-01T12:55:34.206Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        235,
+                        265
+                    ],
+                    [
+                        241,
+                        258
+                    ],
+                    [
+                        248,
+                        257
+                    ],
+                    [
+                        251,
+                        249
+                    ],
+                    [
+                        262,
+                        235
+                    ],
+                    [
+                        275,
+                        211
+                    ],
+                    [
+                        271,
+                        207
+                    ],
+                    [
+                        268,
+                        200
+                    ],
+                    [
+                        270,
+                        191
+                    ],
+                    [
+                        290,
+                        170
+                    ],
+                    [
+                        303,
+                        162
+                    ],
+                    [
+                        312,
+                        153
+                    ],
+                    [
+                        321,
+                        128
+                    ],
+                    [
+                        329,
+                        115
+                    ],
+                    [
+                        336,
+                        90
+                    ],
+                    [
+                        343,
+                        83
+                    ],
+                    [
+                        348,
+                        82
+                    ],
+                    [
+                        352,
+                        83
+                    ],
+                    [
+                        357,
+                        89
+                    ],
+                    [
+                        363,
+                        99
+                    ],
+                    [
+                        368,
+                        99
+                    ],
+                    [
+                        374,
+                        104
+                    ],
+                    [
+                        381,
+                        120
+                    ],
+                    [
+                        381,
+                        133
+                    ],
+                    [
+                        379,
+                        140
+                    ],
+                    [
+                        371,
+                        153
+                    ],
+                    [
+                        348,
+                        167
+                    ],
+                    [
+                        332,
+                        265
+                    ],
+                    [
+                        329,
+                        269
+                    ],
+                    [
+                        236,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150105465,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.206Z",
+            "updatedAt": "2024-03-01T12:55:34.206Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        235,
+                        82
+                    ],
+                    [
+                        381,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150105466,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.207Z",
+            "updatedAt": "2024-03-01T12:55:34.207Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        461,
+                        141
+                    ],
+                    [
+                        454,
+                        135
+                    ],
+                    [
+                        455,
+                        126
+                    ],
+                    [
+                        472,
+                        111
+                    ],
+                    [
+                        472,
+                        99
+                    ],
+                    [
+                        468,
+                        101
+                    ],
+                    [
+                        462,
+                        101
+                    ],
+                    [
+                        458,
+                        99
+                    ],
+                    [
+                        454,
+                        95
+                    ],
+                    [
+                        454,
+                        86
+                    ],
+                    [
+                        461,
+                        72
+                    ],
+                    [
+                        456,
+                        63
+                    ],
+                    [
+                        456,
+                        49
+                    ],
+                    [
+                        459,
+                        44
+                    ],
+                    [
+                        464,
+                        41
+                    ],
+                    [
+                        477,
+                        41
+                    ],
+                    [
+                        479,
+                        42
+                    ],
+                    [
+                        479,
+                        134
+                    ],
+                    [
+                        469,
+                        141
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150105467,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.208Z",
+            "updatedAt": "2024-03-01T12:55:34.208Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        454,
+                        41
+                    ],
+                    [
+                        479,
+                        141
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,130 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18739807,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 2,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:38.170Z",
+            "updatedAt": "2024-03-01T13:00:38.170Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150121405,
+            "classId": 6532745,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:38.170Z",
+            "updatedAt": "2024-03-01T13:00:38.170Z",
+            "tags": [],
+            "classTitle": "trash etc",
+            "points": {
+                "exterior": [
+                    [
+                        276,
+                        102
+                    ],
+                    [
+                        282,
+                        101
+                    ],
+                    [
+                        287,
+                        96
+                    ],
+                    [
+                        288,
+                        84
+                    ],
+                    [
+                        286,
+                        81
+                    ],
+                    [
+                        272,
+                        81
+                    ],
+                    [
+                        271,
+                        85
+                    ],
+                    [
+                        266,
+                        85
+                    ],
+                    [
+                        264,
+                        88
+                    ],
+                    [
+                        257,
+                        89
+                    ],
+                    [
+                        254,
+                        92
+                    ],
+                    [
+                        254,
+                        95
+                    ],
+                    [
+                        257,
+                        96
+                    ],
+                    [
+                        262,
+                        96
+                    ],
+                    [
+                        266,
+                        100
+                    ],
+                    [
+                        268,
+                        99
+                    ],
+                    [
+                        276,
+                        102
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150121406,
+            "classId": 6532745,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:38.171Z",
+            "updatedAt": "2024-03-01T13:00:38.171Z",
+            "tags": [],
+            "classTitle": "trash etc",
+            "points": {
+                "exterior": [
+                    [
+                        254,
+                        81
+                    ],
+                    [
+                        288,
+                        102
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

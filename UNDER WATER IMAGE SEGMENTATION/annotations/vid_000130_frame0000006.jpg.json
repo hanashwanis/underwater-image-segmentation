@@ -1,0 +1,94 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18733748,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 130,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:32.012Z",
+            "updatedAt": "2024-03-01T12:53:32.012Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150099415,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:32.013Z",
+            "updatedAt": "2024-03-01T12:53:32.013Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        258
+                    ],
+                    [
+                        27,
+                        255
+                    ],
+                    [
+                        31,
+                        259
+                    ],
+                    [
+                        32,
+                        263
+                    ],
+                    [
+                        51,
+                        263
+                    ],
+                    [
+                        54,
+                        267
+                    ],
+                    [
+                        54,
+                        269
+                    ],
+                    [
+                        1,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150099416,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:32.013Z",
+            "updatedAt": "2024-03-01T12:53:32.013Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        255
+                    ],
+                    [
+                        54,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,212 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734839,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 338,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:48.067Z",
+            "updatedAt": "2024-03-01T12:54:48.067Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150103168,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:48.067Z",
+            "updatedAt": "2024-03-01T12:54:48.067Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        2,
+                        166
+                    ],
+                    [
+                        5,
+                        164
+                    ],
+                    [
+                        17,
+                        164
+                    ],
+                    [
+                        42,
+                        156
+                    ],
+                    [
+                        47,
+                        153
+                    ],
+                    [
+                        53,
+                        152
+                    ],
+                    [
+                        55,
+                        155
+                    ],
+                    [
+                        73,
+                        196
+                    ],
+                    [
+                        84,
+                        214
+                    ],
+                    [
+                        85,
+                        223
+                    ],
+                    [
+                        94,
+                        238
+                    ],
+                    [
+                        95,
+                        252
+                    ],
+                    [
+                        98,
+                        252
+                    ],
+                    [
+                        103,
+                        260
+                    ],
+                    [
+                        105,
+                        268
+                    ],
+                    [
+                        105,
+                        269
+                    ],
+                    [
+                        1,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150103169,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:48.067Z",
+            "updatedAt": "2024-03-01T12:54:48.067Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        1,
+                        152
+                    ],
+                    [
+                        105,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150103170,
+            "classId": 6532751,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:48.068Z",
+            "updatedAt": "2024-03-01T12:54:48.068Z",
+            "tags": [],
+            "classTitle": "trash rubber",
+            "points": {
+                "exterior": [
+                    [
+                        308,
+                        148
+                    ],
+                    [
+                        313,
+                        144
+                    ],
+                    [
+                        314,
+                        135
+                    ],
+                    [
+                        310,
+                        129
+                    ],
+                    [
+                        303,
+                        129
+                    ],
+                    [
+                        297,
+                        135
+                    ],
+                    [
+                        297,
+                        140
+                    ],
+                    [
+                        298,
+                        144
+                    ],
+                    [
+                        302,
+                        147
+                    ],
+                    [
+                        308,
+                        148
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150103171,
+            "classId": 6532751,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:48.068Z",
+            "updatedAt": "2024-03-01T12:54:48.068Z",
+            "tags": [],
+            "classTitle": "trash rubber",
+            "points": {
+                "exterior": [
+                    [
+                        297,
+                        129
+                    ],
+                    [
+                        314,
+                        148
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,285 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740142,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 47,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.265Z",
+            "updatedAt": "2024-03-01T13:01:01.265Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150123114,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.265Z",
+            "updatedAt": "2024-03-01T13:01:01.265Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        409,
+                        263
+                    ],
+                    [
+                        411,
+                        259
+                    ],
+                    [
+                        421,
+                        249
+                    ],
+                    [
+                        421,
+                        242
+                    ],
+                    [
+                        425,
+                        230
+                    ],
+                    [
+                        438,
+                        216
+                    ],
+                    [
+                        444,
+                        199
+                    ],
+                    [
+                        448,
+                        193
+                    ],
+                    [
+                        448,
+                        189
+                    ],
+                    [
+                        453,
+                        177
+                    ],
+                    [
+                        461,
+                        170
+                    ],
+                    [
+                        470,
+                        170
+                    ],
+                    [
+                        479,
+                        176
+                    ],
+                    [
+                        479,
+                        269
+                    ],
+                    [
+                        409,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123115,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.265Z",
+            "updatedAt": "2024-03-01T13:01:01.265Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        335,
+                        267
+                    ],
+                    [
+                        339,
+                        253
+                    ],
+                    [
+                        348,
+                        239
+                    ],
+                    [
+                        356,
+                        220
+                    ],
+                    [
+                        364,
+                        207
+                    ],
+                    [
+                        366,
+                        197
+                    ],
+                    [
+                        372,
+                        192
+                    ],
+                    [
+                        379,
+                        192
+                    ],
+                    [
+                        383,
+                        195
+                    ],
+                    [
+                        391,
+                        196
+                    ],
+                    [
+                        396,
+                        201
+                    ],
+                    [
+                        402,
+                        211
+                    ],
+                    [
+                        402,
+                        227
+                    ],
+                    [
+                        400,
+                        257
+                    ],
+                    [
+                        400,
+                        268
+                    ],
+                    [
+                        400,
+                        269
+                    ],
+                    [
+                        336,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123116,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.266Z",
+            "updatedAt": "2024-03-01T13:01:01.266Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        335,
+                        170
+                    ],
+                    [
+                        479,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123117,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.266Z",
+            "updatedAt": "2024-03-01T13:01:01.266Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        250,
+                        72
+                    ],
+                    [
+                        253,
+                        65
+                    ],
+                    [
+                        245,
+                        56
+                    ],
+                    [
+                        228,
+                        55
+                    ],
+                    [
+                        226,
+                        57
+                    ],
+                    [
+                        225,
+                        64
+                    ],
+                    [
+                        227,
+                        65
+                    ],
+                    [
+                        246,
+                        72
+                    ],
+                    [
+                        250,
+                        72
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123118,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.267Z",
+            "updatedAt": "2024-03-01T13:01:01.267Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        225,
+                        55
+                    ],
+                    [
+                        253,
+                        72
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

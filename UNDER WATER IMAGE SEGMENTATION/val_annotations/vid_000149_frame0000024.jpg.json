@@ -1,0 +1,190 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18739358,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 149,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:08.686Z",
+            "updatedAt": "2024-03-01T13:00:08.686Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150119104,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:08.687Z",
+            "updatedAt": "2024-03-01T13:00:08.687Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        31,
+                        356
+                    ],
+                    [
+                        29,
+                        356
+                    ],
+                    [
+                        29,
+                        358
+                    ],
+                    [
+                        24,
+                        358
+                    ],
+                    [
+                        24,
+                        359
+                    ],
+                    [
+                        0,
+                        359
+                    ],
+                    [
+                        1,
+                        224
+                    ],
+                    [
+                        4,
+                        225
+                    ],
+                    [
+                        5,
+                        228
+                    ],
+                    [
+                        7,
+                        239
+                    ],
+                    [
+                        15,
+                        246
+                    ],
+                    [
+                        20,
+                        257
+                    ],
+                    [
+                        26,
+                        261
+                    ],
+                    [
+                        26,
+                        265
+                    ],
+                    [
+                        28,
+                        269
+                    ],
+                    [
+                        31,
+                        271
+                    ],
+                    [
+                        33,
+                        275
+                    ],
+                    [
+                        35,
+                        275
+                    ],
+                    [
+                        36,
+                        271
+                    ],
+                    [
+                        39,
+                        271
+                    ],
+                    [
+                        54,
+                        279
+                    ],
+                    [
+                        60,
+                        286
+                    ],
+                    [
+                        71,
+                        284
+                    ],
+                    [
+                        86,
+                        284
+                    ],
+                    [
+                        90,
+                        286
+                    ],
+                    [
+                        92,
+                        290
+                    ],
+                    [
+                        95,
+                        303
+                    ],
+                    [
+                        95,
+                        345
+                    ],
+                    [
+                        94,
+                        350
+                    ],
+                    [
+                        90,
+                        354
+                    ],
+                    [
+                        88,
+                        359
+                    ],
+                    [
+                        33,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150119105,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:08.687Z",
+            "updatedAt": "2024-03-01T13:00:08.687Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        224
+                    ],
+                    [
+                        95,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

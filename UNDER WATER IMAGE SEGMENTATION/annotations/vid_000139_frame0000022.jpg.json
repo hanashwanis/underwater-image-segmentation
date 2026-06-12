@@ -1,0 +1,220 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18738793,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 139,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:26.955Z",
+            "updatedAt": "2024-03-01T12:59:26.955Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150117076,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:26.956Z",
+            "updatedAt": "2024-03-01T12:59:26.956Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        424,
+                        148
+                    ],
+                    [
+                        421,
+                        145
+                    ],
+                    [
+                        421,
+                        141
+                    ],
+                    [
+                        424,
+                        138
+                    ],
+                    [
+                        433,
+                        135
+                    ],
+                    [
+                        449,
+                        134
+                    ],
+                    [
+                        454,
+                        132
+                    ],
+                    [
+                        479,
+                        133
+                    ],
+                    [
+                        479,
+                        144
+                    ],
+                    [
+                        452,
+                        144
+                    ],
+                    [
+                        436,
+                        150
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150117077,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:26.956Z",
+            "updatedAt": "2024-03-01T12:59:26.956Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        421,
+                        132
+                    ],
+                    [
+                        479,
+                        150
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150117078,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:26.958Z",
+            "updatedAt": "2024-03-01T12:59:26.958Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        8,
+                        47
+                    ],
+                    [
+                        17,
+                        44
+                    ],
+                    [
+                        43,
+                        42
+                    ],
+                    [
+                        75,
+                        28
+                    ],
+                    [
+                        90,
+                        24
+                    ],
+                    [
+                        108,
+                        23
+                    ],
+                    [
+                        110,
+                        21
+                    ],
+                    [
+                        110,
+                        16
+                    ],
+                    [
+                        106,
+                        12
+                    ],
+                    [
+                        90,
+                        13
+                    ],
+                    [
+                        67,
+                        19
+                    ],
+                    [
+                        42,
+                        31
+                    ],
+                    [
+                        8,
+                        35
+                    ],
+                    [
+                        3,
+                        37
+                    ],
+                    [
+                        1,
+                        42
+                    ],
+                    [
+                        1,
+                        44
+                    ],
+                    [
+                        5,
+                        47
+                    ],
+                    [
+                        8,
+                        47
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150117079,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:26.958Z",
+            "updatedAt": "2024-03-01T12:59:26.958Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        1,
+                        12
+                    ],
+                    [
+                        110,
+                        47
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,166 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737454,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 423,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:52.474Z",
+            "updatedAt": "2024-03-01T12:57:52.474Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150112208,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:52.474Z",
+            "updatedAt": "2024-03-01T12:57:52.474Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        284,
+                        205
+                    ],
+                    [
+                        285,
+                        198
+                    ],
+                    [
+                        288,
+                        191
+                    ],
+                    [
+                        315,
+                        190
+                    ],
+                    [
+                        331,
+                        181
+                    ],
+                    [
+                        340,
+                        172
+                    ],
+                    [
+                        356,
+                        163
+                    ],
+                    [
+                        362,
+                        157
+                    ],
+                    [
+                        362,
+                        155
+                    ],
+                    [
+                        359,
+                        153
+                    ],
+                    [
+                        348,
+                        162
+                    ],
+                    [
+                        342,
+                        163
+                    ],
+                    [
+                        330,
+                        171
+                    ],
+                    [
+                        327,
+                        171
+                    ],
+                    [
+                        322,
+                        175
+                    ],
+                    [
+                        319,
+                        182
+                    ],
+                    [
+                        313,
+                        185
+                    ],
+                    [
+                        300,
+                        185
+                    ],
+                    [
+                        297,
+                        183
+                    ],
+                    [
+                        289,
+                        183
+                    ],
+                    [
+                        281,
+                        186
+                    ],
+                    [
+                        277,
+                        190
+                    ],
+                    [
+                        277,
+                        197
+                    ],
+                    [
+                        279,
+                        204
+                    ],
+                    [
+                        281,
+                        205
+                    ],
+                    [
+                        284,
+                        205
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150112209,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:52.475Z",
+            "updatedAt": "2024-03-01T12:57:52.475Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        277,
+                        153
+                    ],
+                    [
+                        362,
+                        205
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

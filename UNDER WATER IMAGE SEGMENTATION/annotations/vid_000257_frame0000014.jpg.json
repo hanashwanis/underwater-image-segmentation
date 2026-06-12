@@ -1,0 +1,162 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734516,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 257,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:27.629Z",
+            "updatedAt": "2024-03-01T12:54:27.629Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150102058,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:27.629Z",
+            "updatedAt": "2024-03-01T12:54:27.629Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        442,
+                        152
+                    ],
+                    [
+                        448,
+                        147
+                    ],
+                    [
+                        452,
+                        141
+                    ],
+                    [
+                        457,
+                        139
+                    ],
+                    [
+                        464,
+                        131
+                    ],
+                    [
+                        472,
+                        127
+                    ],
+                    [
+                        473,
+                        123
+                    ],
+                    [
+                        466,
+                        109
+                    ],
+                    [
+                        452,
+                        106
+                    ],
+                    [
+                        436,
+                        109
+                    ],
+                    [
+                        434,
+                        111
+                    ],
+                    [
+                        413,
+                        109
+                    ],
+                    [
+                        407,
+                        111
+                    ],
+                    [
+                        402,
+                        115
+                    ],
+                    [
+                        399,
+                        115
+                    ],
+                    [
+                        392,
+                        124
+                    ],
+                    [
+                        388,
+                        125
+                    ],
+                    [
+                        386,
+                        128
+                    ],
+                    [
+                        385,
+                        132
+                    ],
+                    [
+                        395,
+                        141
+                    ],
+                    [
+                        413,
+                        144
+                    ],
+                    [
+                        419,
+                        147
+                    ],
+                    [
+                        430,
+                        147
+                    ],
+                    [
+                        436,
+                        151
+                    ],
+                    [
+                        442,
+                        152
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150102059,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:27.630Z",
+            "updatedAt": "2024-03-01T12:54:27.630Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        385,
+                        106
+                    ],
+                    [
+                        473,
+                        152
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

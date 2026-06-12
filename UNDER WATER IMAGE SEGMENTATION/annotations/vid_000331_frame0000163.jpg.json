@@ -1,0 +1,150 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18733586,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 331,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:21.766Z",
+            "updatedAt": "2024-03-01T12:53:21.766Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150098861,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:21.767Z",
+            "updatedAt": "2024-03-01T12:53:21.767Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        407,
+                        239
+                    ],
+                    [
+                        412,
+                        235
+                    ],
+                    [
+                        413,
+                        231
+                    ],
+                    [
+                        412,
+                        212
+                    ],
+                    [
+                        399,
+                        199
+                    ],
+                    [
+                        395,
+                        190
+                    ],
+                    [
+                        386,
+                        179
+                    ],
+                    [
+                        382,
+                        171
+                    ],
+                    [
+                        375,
+                        164
+                    ],
+                    [
+                        363,
+                        164
+                    ],
+                    [
+                        350,
+                        172
+                    ],
+                    [
+                        347,
+                        178
+                    ],
+                    [
+                        347,
+                        182
+                    ],
+                    [
+                        349,
+                        185
+                    ],
+                    [
+                        350,
+                        193
+                    ],
+                    [
+                        360,
+                        210
+                    ],
+                    [
+                        367,
+                        213
+                    ],
+                    [
+                        376,
+                        225
+                    ],
+                    [
+                        385,
+                        230
+                    ],
+                    [
+                        393,
+                        237
+                    ],
+                    [
+                        398,
+                        239
+                    ],
+                    [
+                        407,
+                        239
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150098862,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:21.767Z",
+            "updatedAt": "2024-03-01T12:53:21.767Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        347,
+                        164
+                    ],
+                    [
+                        413,
+                        239
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

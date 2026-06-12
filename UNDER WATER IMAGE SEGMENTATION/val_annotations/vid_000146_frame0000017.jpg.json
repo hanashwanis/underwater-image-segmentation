@@ -1,0 +1,212 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740437,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 146,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.316Z",
+            "updatedAt": "2024-03-01T13:01:21.316Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150124551,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.317Z",
+            "updatedAt": "2024-03-01T13:01:21.317Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        220,
+                        228
+                    ],
+                    [
+                        224,
+                        226
+                    ],
+                    [
+                        226,
+                        222
+                    ],
+                    [
+                        225,
+                        217
+                    ],
+                    [
+                        223,
+                        213
+                    ],
+                    [
+                        213,
+                        212
+                    ],
+                    [
+                        204,
+                        208
+                    ],
+                    [
+                        198,
+                        209
+                    ],
+                    [
+                        193,
+                        222
+                    ],
+                    [
+                        194,
+                        225
+                    ],
+                    [
+                        207,
+                        228
+                    ],
+                    [
+                        220,
+                        228
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150124552,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.318Z",
+            "updatedAt": "2024-03-01T13:01:21.318Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        193,
+                        208
+                    ],
+                    [
+                        226,
+                        228
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150124553,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.319Z",
+            "updatedAt": "2024-03-01T13:01:21.319Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        187
+                    ],
+                    [
+                        138,
+                        186
+                    ],
+                    [
+                        143,
+                        188
+                    ],
+                    [
+                        158,
+                        188
+                    ],
+                    [
+                        160,
+                        191
+                    ],
+                    [
+                        161,
+                        195
+                    ],
+                    [
+                        176,
+                        196
+                    ],
+                    [
+                        182,
+                        204
+                    ],
+                    [
+                        188,
+                        222
+                    ],
+                    [
+                        193,
+                        230
+                    ],
+                    [
+                        196,
+                        232
+                    ],
+                    [
+                        198,
+                        247
+                    ],
+                    [
+                        209,
+                        268
+                    ],
+                    [
+                        208,
+                        269
+                    ],
+                    [
+                        1,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150124554,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.319Z",
+            "updatedAt": "2024-03-01T13:01:21.319Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        186
+                    ],
+                    [
+                        209,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

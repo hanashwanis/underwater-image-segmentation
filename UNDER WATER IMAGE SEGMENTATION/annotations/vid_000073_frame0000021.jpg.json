@@ -1,0 +1,260 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737212,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 73,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:31.074Z",
+            "updatedAt": "2024-03-01T12:57:31.074Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150111403,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:31.075Z",
+            "updatedAt": "2024-03-01T12:57:31.075Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        295,
+                        178
+                    ],
+                    [
+                        299,
+                        176
+                    ],
+                    [
+                        312,
+                        175
+                    ],
+                    [
+                        327,
+                        163
+                    ],
+                    [
+                        337,
+                        151
+                    ],
+                    [
+                        337,
+                        128
+                    ],
+                    [
+                        335,
+                        122
+                    ],
+                    [
+                        329,
+                        117
+                    ],
+                    [
+                        325,
+                        119
+                    ],
+                    [
+                        322,
+                        118
+                    ],
+                    [
+                        321,
+                        113
+                    ],
+                    [
+                        318,
+                        108
+                    ],
+                    [
+                        301,
+                        101
+                    ],
+                    [
+                        280,
+                        104
+                    ],
+                    [
+                        271,
+                        109
+                    ],
+                    [
+                        265,
+                        116
+                    ],
+                    [
+                        262,
+                        128
+                    ],
+                    [
+                        264,
+                        150
+                    ],
+                    [
+                        269,
+                        163
+                    ],
+                    [
+                        279,
+                        174
+                    ],
+                    [
+                        286,
+                        177
+                    ],
+                    [
+                        295,
+                        178
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150111404,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:31.075Z",
+            "updatedAt": "2024-03-01T12:57:31.075Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        262,
+                        101
+                    ],
+                    [
+                        337,
+                        178
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150111405,
+            "classId": 6532740,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:31.075Z",
+            "updatedAt": "2024-03-01T12:57:31.075Z",
+            "tags": [],
+            "classTitle": "animal starfish",
+            "points": {
+                "exterior": [
+                    [
+                        335,
+                        122
+                    ],
+                    [
+                        335,
+                        114
+                    ],
+                    [
+                        337,
+                        112
+                    ],
+                    [
+                        337,
+                        109
+                    ],
+                    [
+                        332,
+                        107
+                    ],
+                    [
+                        327,
+                        100
+                    ],
+                    [
+                        325,
+                        100
+                    ],
+                    [
+                        323,
+                        104
+                    ],
+                    [
+                        321,
+                        103
+                    ],
+                    [
+                        319,
+                        105
+                    ],
+                    [
+                        319,
+                        109
+                    ],
+                    [
+                        323,
+                        113
+                    ],
+                    [
+                        323,
+                        119
+                    ],
+                    [
+                        325,
+                        120
+                    ],
+                    [
+                        328,
+                        117
+                    ],
+                    [
+                        330,
+                        117
+                    ],
+                    [
+                        335,
+                        122
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150111406,
+            "classId": 6532740,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:31.075Z",
+            "updatedAt": "2024-03-01T12:57:31.075Z",
+            "tags": [],
+            "classTitle": "animal starfish",
+            "points": {
+                "exterior": [
+                    [
+                        319,
+                        100
+                    ],
+                    [
+                        337,
+                        122
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

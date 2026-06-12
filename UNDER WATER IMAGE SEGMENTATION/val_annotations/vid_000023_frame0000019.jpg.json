@@ -1,0 +1,90 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740452,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 23,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.336Z",
+            "updatedAt": "2024-03-01T13:01:21.336Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150124622,
+            "classId": 6532749,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.337Z",
+            "updatedAt": "2024-03-01T13:01:21.337Z",
+            "tags": [],
+            "classTitle": "trash paper",
+            "points": {
+                "exterior": [
+                    [
+                        175,
+                        249
+                    ],
+                    [
+                        185,
+                        245
+                    ],
+                    [
+                        187,
+                        241
+                    ],
+                    [
+                        191,
+                        239
+                    ],
+                    [
+                        205,
+                        257
+                    ],
+                    [
+                        206,
+                        269
+                    ],
+                    [
+                        176,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150124623,
+            "classId": 6532749,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:21.338Z",
+            "updatedAt": "2024-03-01T13:01:21.338Z",
+            "tags": [],
+            "classTitle": "trash paper",
+            "points": {
+                "exterior": [
+                    [
+                        175,
+                        239
+                    ],
+                    [
+                        206,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

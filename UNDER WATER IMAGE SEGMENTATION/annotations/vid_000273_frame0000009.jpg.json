@@ -1,0 +1,288 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18733362,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 273,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:02.484Z",
+            "updatedAt": "2024-03-01T12:53:02.484Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150098130,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:02.484Z",
+            "updatedAt": "2024-03-01T12:53:02.484Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        58,
+                        240
+                    ],
+                    [
+                        61,
+                        234
+                    ],
+                    [
+                        62,
+                        225
+                    ],
+                    [
+                        63,
+                        230
+                    ],
+                    [
+                        67,
+                        231
+                    ],
+                    [
+                        68,
+                        230
+                    ],
+                    [
+                        67,
+                        224
+                    ],
+                    [
+                        69,
+                        222
+                    ],
+                    [
+                        71,
+                        222
+                    ],
+                    [
+                        74,
+                        226
+                    ],
+                    [
+                        77,
+                        225
+                    ],
+                    [
+                        74,
+                        219
+                    ],
+                    [
+                        76,
+                        216
+                    ],
+                    [
+                        76,
+                        210
+                    ],
+                    [
+                        74,
+                        207
+                    ],
+                    [
+                        70,
+                        206
+                    ],
+                    [
+                        66,
+                        200
+                    ],
+                    [
+                        61,
+                        197
+                    ],
+                    [
+                        40,
+                        198
+                    ],
+                    [
+                        36,
+                        195
+                    ],
+                    [
+                        26,
+                        195
+                    ],
+                    [
+                        19,
+                        193
+                    ],
+                    [
+                        3,
+                        193
+                    ],
+                    [
+                        1,
+                        195
+                    ],
+                    [
+                        2,
+                        223
+                    ],
+                    [
+                        11,
+                        222
+                    ],
+                    [
+                        16,
+                        226
+                    ],
+                    [
+                        23,
+                        227
+                    ],
+                    [
+                        40,
+                        227
+                    ],
+                    [
+                        56,
+                        225
+                    ],
+                    [
+                        55,
+                        239
+                    ],
+                    [
+                        58,
+                        240
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150098131,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:02.485Z",
+            "updatedAt": "2024-03-01T12:53:02.485Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        1,
+                        193
+                    ],
+                    [
+                        77,
+                        240
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150098132,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:02.485Z",
+            "updatedAt": "2024-03-01T12:53:02.485Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        247,
+                        270
+                    ],
+                    [
+                        249,
+                        268
+                    ],
+                    [
+                        256,
+                        266
+                    ],
+                    [
+                        264,
+                        266
+                    ],
+                    [
+                        266,
+                        264
+                    ],
+                    [
+                        268,
+                        265
+                    ],
+                    [
+                        269,
+                        264
+                    ],
+                    [
+                        268,
+                        254
+                    ],
+                    [
+                        263,
+                        250
+                    ],
+                    [
+                        243,
+                        251
+                    ],
+                    [
+                        239,
+                        258
+                    ],
+                    [
+                        239,
+                        263
+                    ],
+                    [
+                        240,
+                        267
+                    ],
+                    [
+                        247,
+                        270
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150098133,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:02.486Z",
+            "updatedAt": "2024-03-01T12:53:02.486Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        239,
+                        250
+                    ],
+                    [
+                        269,
+                        270
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

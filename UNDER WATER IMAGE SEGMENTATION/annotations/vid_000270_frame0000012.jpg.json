@@ -1,0 +1,122 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736432,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 270,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:37.850Z",
+            "updatedAt": "2024-03-01T12:56:37.850Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150108697,
+            "classId": 6532746,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:37.850Z",
+            "updatedAt": "2024-03-01T12:56:37.850Z",
+            "tags": [],
+            "classTitle": "trash fabric",
+            "points": {
+                "exterior": [
+                    [
+                        163,
+                        12
+                    ],
+                    [
+                        146,
+                        12
+                    ],
+                    [
+                        143,
+                        15
+                    ],
+                    [
+                        144,
+                        18
+                    ],
+                    [
+                        149,
+                        20
+                    ],
+                    [
+                        166,
+                        20
+                    ],
+                    [
+                        179,
+                        19
+                    ],
+                    [
+                        180,
+                        14
+                    ],
+                    [
+                        173,
+                        5
+                    ],
+                    [
+                        166,
+                        5
+                    ],
+                    [
+                        161,
+                        0
+                    ],
+                    [
+                        155,
+                        0
+                    ],
+                    [
+                        154,
+                        5
+                    ],
+                    [
+                        159,
+                        9
+                    ],
+                    [
+                        163,
+                        12
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150108698,
+            "classId": 6532746,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:37.850Z",
+            "updatedAt": "2024-03-01T12:56:37.850Z",
+            "tags": [],
+            "classTitle": "trash fabric",
+            "points": {
+                "exterior": [
+                    [
+                        143,
+                        0
+                    ],
+                    [
+                        180,
+                        20
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

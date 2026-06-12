@@ -1,0 +1,235 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734602,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 160,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:31.616Z",
+            "updatedAt": "2024-03-01T12:54:31.616Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150102342,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:31.617Z",
+            "updatedAt": "2024-03-01T12:54:31.617Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        226,
+                        268
+                    ],
+                    [
+                        226,
+                        238
+                    ],
+                    [
+                        230,
+                        227
+                    ],
+                    [
+                        231,
+                        219
+                    ],
+                    [
+                        234,
+                        215
+                    ],
+                    [
+                        237,
+                        214
+                    ],
+                    [
+                        240,
+                        215
+                    ],
+                    [
+                        243,
+                        220
+                    ],
+                    [
+                        264,
+                        220
+                    ],
+                    [
+                        281,
+                        223
+                    ],
+                    [
+                        314,
+                        223
+                    ],
+                    [
+                        321,
+                        225
+                    ],
+                    [
+                        333,
+                        223
+                    ],
+                    [
+                        336,
+                        227
+                    ],
+                    [
+                        336,
+                        232
+                    ],
+                    [
+                        340,
+                        241
+                    ],
+                    [
+                        344,
+                        259
+                    ],
+                    [
+                        357,
+                        260
+                    ],
+                    [
+                        361,
+                        265
+                    ],
+                    [
+                        361,
+                        269
+                    ],
+                    [
+                        227,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150102343,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:31.617Z",
+            "updatedAt": "2024-03-01T12:54:31.617Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        31,
+                        265
+                    ],
+                    [
+                        37,
+                        256
+                    ],
+                    [
+                        48,
+                        246
+                    ],
+                    [
+                        67,
+                        236
+                    ],
+                    [
+                        73,
+                        236
+                    ],
+                    [
+                        88,
+                        240
+                    ],
+                    [
+                        105,
+                        241
+                    ],
+                    [
+                        115,
+                        241
+                    ],
+                    [
+                        126,
+                        236
+                    ],
+                    [
+                        129,
+                        236
+                    ],
+                    [
+                        132,
+                        239
+                    ],
+                    [
+                        133,
+                        241
+                    ],
+                    [
+                        145,
+                        240
+                    ],
+                    [
+                        148,
+                        244
+                    ],
+                    [
+                        151,
+                        254
+                    ],
+                    [
+                        151,
+                        265
+                    ],
+                    [
+                        146,
+                        269
+                    ],
+                    [
+                        32,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150102344,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:31.617Z",
+            "updatedAt": "2024-03-01T12:54:31.617Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        31,
+                        214
+                    ],
+                    [
+                        361,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

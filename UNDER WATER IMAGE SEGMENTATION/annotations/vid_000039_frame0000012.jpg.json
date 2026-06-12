@@ -1,0 +1,340 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737033,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 39,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.663Z",
+            "updatedAt": "2024-03-01T12:57:18.663Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150110770,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.663Z",
+            "updatedAt": "2024-03-01T12:57:18.663Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        163,
+                        266
+                    ],
+                    [
+                        162,
+                        259
+                    ],
+                    [
+                        164,
+                        255
+                    ],
+                    [
+                        169,
+                        251
+                    ],
+                    [
+                        182,
+                        250
+                    ],
+                    [
+                        183,
+                        246
+                    ],
+                    [
+                        187,
+                        242
+                    ],
+                    [
+                        194,
+                        239
+                    ],
+                    [
+                        217,
+                        219
+                    ],
+                    [
+                        230,
+                        204
+                    ],
+                    [
+                        238,
+                        198
+                    ],
+                    [
+                        241,
+                        190
+                    ],
+                    [
+                        256,
+                        169
+                    ],
+                    [
+                        263,
+                        155
+                    ],
+                    [
+                        269,
+                        147
+                    ],
+                    [
+                        271,
+                        139
+                    ],
+                    [
+                        276,
+                        130
+                    ],
+                    [
+                        300,
+                        112
+                    ],
+                    [
+                        312,
+                        108
+                    ],
+                    [
+                        319,
+                        83
+                    ],
+                    [
+                        324,
+                        76
+                    ],
+                    [
+                        335,
+                        51
+                    ],
+                    [
+                        344,
+                        44
+                    ],
+                    [
+                        351,
+                        44
+                    ],
+                    [
+                        362,
+                        55
+                    ],
+                    [
+                        369,
+                        67
+                    ],
+                    [
+                        374,
+                        85
+                    ],
+                    [
+                        380,
+                        98
+                    ],
+                    [
+                        380,
+                        109
+                    ],
+                    [
+                        374,
+                        115
+                    ],
+                    [
+                        339,
+                        121
+                    ],
+                    [
+                        339,
+                        131
+                    ],
+                    [
+                        329,
+                        161
+                    ],
+                    [
+                        324,
+                        193
+                    ],
+                    [
+                        310,
+                        225
+                    ],
+                    [
+                        306,
+                        249
+                    ],
+                    [
+                        303,
+                        259
+                    ],
+                    [
+                        295,
+                        269
+                    ],
+                    [
+                        167,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110771,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.664Z",
+            "updatedAt": "2024-03-01T12:57:18.664Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        162,
+                        44
+                    ],
+                    [
+                        380,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110772,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.664Z",
+            "updatedAt": "2024-03-01T12:57:18.664Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        457,
+                        101
+                    ],
+                    [
+                        452,
+                        98
+                    ],
+                    [
+                        448,
+                        94
+                    ],
+                    [
+                        448,
+                        88
+                    ],
+                    [
+                        453,
+                        80
+                    ],
+                    [
+                        461,
+                        71
+                    ],
+                    [
+                        465,
+                        69
+                    ],
+                    [
+                        467,
+                        65
+                    ],
+                    [
+                        466,
+                        59
+                    ],
+                    [
+                        460,
+                        57
+                    ],
+                    [
+                        455,
+                        52
+                    ],
+                    [
+                        454,
+                        45
+                    ],
+                    [
+                        457,
+                        35
+                    ],
+                    [
+                        459,
+                        14
+                    ],
+                    [
+                        465,
+                        6
+                    ],
+                    [
+                        474,
+                        5
+                    ],
+                    [
+                        479,
+                        11
+                    ],
+                    [
+                        479,
+                        85
+                    ],
+                    [
+                        466,
+                        99
+                    ],
+                    [
+                        462,
+                        101
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110773,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.664Z",
+            "updatedAt": "2024-03-01T12:57:18.664Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        448,
+                        5
+                    ],
+                    [
+                        479,
+                        101
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

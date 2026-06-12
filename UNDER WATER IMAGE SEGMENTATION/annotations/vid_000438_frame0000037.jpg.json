@@ -1,0 +1,158 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737826,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 438,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:18.286Z",
+            "updatedAt": "2024-03-01T12:58:18.286Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150113592,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:18.287Z",
+            "updatedAt": "2024-03-01T12:58:18.287Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        236,
+                        318
+                    ],
+                    [
+                        241,
+                        301
+                    ],
+                    [
+                        242,
+                        288
+                    ],
+                    [
+                        245,
+                        282
+                    ],
+                    [
+                        245,
+                        275
+                    ],
+                    [
+                        247,
+                        272
+                    ],
+                    [
+                        248,
+                        264
+                    ],
+                    [
+                        257,
+                        245
+                    ],
+                    [
+                        259,
+                        235
+                    ],
+                    [
+                        259,
+                        222
+                    ],
+                    [
+                        265,
+                        202
+                    ],
+                    [
+                        266,
+                        184
+                    ],
+                    [
+                        277,
+                        162
+                    ],
+                    [
+                        279,
+                        152
+                    ],
+                    [
+                        279,
+                        126
+                    ],
+                    [
+                        277,
+                        122
+                    ],
+                    [
+                        271,
+                        124
+                    ],
+                    [
+                        266,
+                        130
+                    ],
+                    [
+                        260,
+                        146
+                    ],
+                    [
+                        240,
+                        183
+                    ],
+                    [
+                        225,
+                        236
+                    ],
+                    [
+                        216,
+                        259
+                    ],
+                    [
+                        208,
+                        318
+                    ],
+                    [
+                        236,
+                        318
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150113593,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:18.288Z",
+            "updatedAt": "2024-03-01T12:58:18.288Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        208,
+                        122
+                    ],
+                    [
+                        279,
+                        318
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

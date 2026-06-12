@@ -1,0 +1,240 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18739090,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 80,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:47.107Z",
+            "updatedAt": "2024-03-01T12:59:47.107Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150118063,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:47.108Z",
+            "updatedAt": "2024-03-01T12:59:47.108Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        6,
+                        181
+                    ],
+                    [
+                        14,
+                        180
+                    ],
+                    [
+                        18,
+                        177
+                    ],
+                    [
+                        23,
+                        176
+                    ],
+                    [
+                        25,
+                        173
+                    ],
+                    [
+                        24,
+                        171
+                    ],
+                    [
+                        18,
+                        171
+                    ],
+                    [
+                        12,
+                        173
+                    ],
+                    [
+                        3,
+                        178
+                    ],
+                    [
+                        2,
+                        180
+                    ],
+                    [
+                        6,
+                        181
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150118064,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:47.108Z",
+            "updatedAt": "2024-03-01T12:59:47.108Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        2,
+                        171
+                    ],
+                    [
+                        25,
+                        181
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150118065,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:47.109Z",
+            "updatedAt": "2024-03-01T12:59:47.109Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        192,
+                        94
+                    ],
+                    [
+                        212,
+                        89
+                    ],
+                    [
+                        224,
+                        82
+                    ],
+                    [
+                        223,
+                        61
+                    ],
+                    [
+                        218,
+                        36
+                    ],
+                    [
+                        212,
+                        29
+                    ],
+                    [
+                        201,
+                        29
+                    ],
+                    [
+                        200,
+                        27
+                    ],
+                    [
+                        197,
+                        27
+                    ],
+                    [
+                        186,
+                        32
+                    ],
+                    [
+                        180,
+                        32
+                    ],
+                    [
+                        175,
+                        37
+                    ],
+                    [
+                        174,
+                        36
+                    ],
+                    [
+                        171,
+                        38
+                    ],
+                    [
+                        173,
+                        53
+                    ],
+                    [
+                        176,
+                        56
+                    ],
+                    [
+                        176,
+                        61
+                    ],
+                    [
+                        178,
+                        65
+                    ],
+                    [
+                        177,
+                        76
+                    ],
+                    [
+                        181,
+                        81
+                    ],
+                    [
+                        181,
+                        87
+                    ],
+                    [
+                        188,
+                        94
+                    ],
+                    [
+                        192,
+                        94
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150118066,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:47.109Z",
+            "updatedAt": "2024-03-01T12:59:47.109Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        171,
+                        27
+                    ],
+                    [
+                        224,
+                        94
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

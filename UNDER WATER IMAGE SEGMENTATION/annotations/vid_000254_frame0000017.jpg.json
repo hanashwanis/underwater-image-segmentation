@@ -1,0 +1,154 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736156,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 254,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:19.302Z",
+            "updatedAt": "2024-03-01T12:56:19.302Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150107687,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:19.302Z",
+            "updatedAt": "2024-03-01T12:56:19.302Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        191,
+                        345
+                    ],
+                    [
+                        201,
+                        341
+                    ],
+                    [
+                        209,
+                        341
+                    ],
+                    [
+                        214,
+                        338
+                    ],
+                    [
+                        230,
+                        336
+                    ],
+                    [
+                        236,
+                        332
+                    ],
+                    [
+                        255,
+                        328
+                    ],
+                    [
+                        264,
+                        322
+                    ],
+                    [
+                        265,
+                        314
+                    ],
+                    [
+                        260,
+                        305
+                    ],
+                    [
+                        249,
+                        292
+                    ],
+                    [
+                        246,
+                        291
+                    ],
+                    [
+                        245,
+                        293
+                    ],
+                    [
+                        234,
+                        299
+                    ],
+                    [
+                        217,
+                        304
+                    ],
+                    [
+                        212,
+                        310
+                    ],
+                    [
+                        206,
+                        313
+                    ],
+                    [
+                        202,
+                        313
+                    ],
+                    [
+                        178,
+                        328
+                    ],
+                    [
+                        176,
+                        333
+                    ],
+                    [
+                        178,
+                        343
+                    ],
+                    [
+                        181,
+                        345
+                    ],
+                    [
+                        191,
+                        345
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150107688,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:19.303Z",
+            "updatedAt": "2024-03-01T12:56:19.303Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        176,
+                        291
+                    ],
+                    [
+                        265,
+                        345
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

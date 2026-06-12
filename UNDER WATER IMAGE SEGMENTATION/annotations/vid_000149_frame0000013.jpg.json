@@ -1,0 +1,300 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735973,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 149,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:06.391Z",
+            "updatedAt": "2024-03-01T12:56:06.391Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150107029,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:06.392Z",
+            "updatedAt": "2024-03-01T12:56:06.392Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        1,
+                        225
+                    ],
+                    [
+                        5,
+                        227
+                    ],
+                    [
+                        17,
+                        240
+                    ],
+                    [
+                        20,
+                        241
+                    ],
+                    [
+                        23,
+                        249
+                    ],
+                    [
+                        30,
+                        251
+                    ],
+                    [
+                        37,
+                        259
+                    ],
+                    [
+                        39,
+                        263
+                    ],
+                    [
+                        39,
+                        268
+                    ],
+                    [
+                        42,
+                        269
+                    ],
+                    [
+                        46,
+                        269
+                    ],
+                    [
+                        48,
+                        264
+                    ],
+                    [
+                        49,
+                        267
+                    ],
+                    [
+                        49,
+                        265
+                    ],
+                    [
+                        52,
+                        264
+                    ],
+                    [
+                        51,
+                        263
+                    ],
+                    [
+                        55,
+                        256
+                    ],
+                    [
+                        57,
+                        255
+                    ],
+                    [
+                        58,
+                        257
+                    ],
+                    [
+                        58,
+                        254
+                    ],
+                    [
+                        60,
+                        252
+                    ],
+                    [
+                        63,
+                        253
+                    ],
+                    [
+                        65,
+                        251
+                    ],
+                    [
+                        71,
+                        257
+                    ],
+                    [
+                        72,
+                        279
+                    ],
+                    [
+                        74,
+                        284
+                    ],
+                    [
+                        79,
+                        288
+                    ],
+                    [
+                        83,
+                        302
+                    ],
+                    [
+                        89,
+                        310
+                    ],
+                    [
+                        95,
+                        331
+                    ],
+                    [
+                        95,
+                        349
+                    ],
+                    [
+                        88,
+                        359
+                    ],
+                    [
+                        0,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150107030,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:06.392Z",
+            "updatedAt": "2024-03-01T12:56:06.392Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        225
+                    ],
+                    [
+                        95,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150107031,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:06.392Z",
+            "updatedAt": "2024-03-01T12:56:06.392Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        139,
+                        207
+                    ],
+                    [
+                        140,
+                        205
+                    ],
+                    [
+                        140,
+                        196
+                    ],
+                    [
+                        139,
+                        192
+                    ],
+                    [
+                        115,
+                        192
+                    ],
+                    [
+                        110,
+                        195
+                    ],
+                    [
+                        109,
+                        203
+                    ],
+                    [
+                        112,
+                        204
+                    ],
+                    [
+                        121,
+                        201
+                    ],
+                    [
+                        133,
+                        203
+                    ],
+                    [
+                        134,
+                        200
+                    ],
+                    [
+                        135,
+                        203
+                    ],
+                    [
+                        136,
+                        200
+                    ],
+                    [
+                        138,
+                        204
+                    ],
+                    [
+                        137,
+                        207
+                    ],
+                    [
+                        139,
+                        207
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150107032,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:06.393Z",
+            "updatedAt": "2024-03-01T12:56:06.393Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        109,
+                        192
+                    ],
+                    [
+                        140,
+                        207
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

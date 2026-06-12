@@ -1,0 +1,196 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735936,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 132,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:04.419Z",
+            "updatedAt": "2024-03-01T12:56:04.419Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150106904,
+            "classId": 6532741,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:04.419Z",
+            "updatedAt": "2024-03-01T12:56:04.419Z",
+            "tags": [],
+            "classTitle": "animal shells",
+            "points": {
+                "exterior": [
+                    [
+                        50,
+                        149
+                    ],
+                    [
+                        53,
+                        146
+                    ],
+                    [
+                        53,
+                        143
+                    ],
+                    [
+                        55,
+                        141
+                    ],
+                    [
+                        55,
+                        136
+                    ],
+                    [
+                        52,
+                        132
+                    ],
+                    [
+                        42,
+                        135
+                    ],
+                    [
+                        37,
+                        140
+                    ],
+                    [
+                        37,
+                        144
+                    ],
+                    [
+                        40,
+                        146
+                    ],
+                    [
+                        46,
+                        149
+                    ],
+                    [
+                        50,
+                        149
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150106905,
+            "classId": 6532741,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:04.420Z",
+            "updatedAt": "2024-03-01T12:56:04.420Z",
+            "tags": [],
+            "classTitle": "animal shells",
+            "points": {
+                "exterior": [
+                    [
+                        37,
+                        132
+                    ],
+                    [
+                        55,
+                        149
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150106906,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:04.420Z",
+            "updatedAt": "2024-03-01T12:56:04.420Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        336,
+                        198
+                    ],
+                    [
+                        340,
+                        194
+                    ],
+                    [
+                        339,
+                        188
+                    ],
+                    [
+                        337,
+                        184
+                    ],
+                    [
+                        326,
+                        178
+                    ],
+                    [
+                        318,
+                        179
+                    ],
+                    [
+                        313,
+                        183
+                    ],
+                    [
+                        313,
+                        190
+                    ],
+                    [
+                        317,
+                        194
+                    ],
+                    [
+                        323,
+                        197
+                    ],
+                    [
+                        336,
+                        198
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150106907,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:04.421Z",
+            "updatedAt": "2024-03-01T12:56:04.421Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        313,
+                        178
+                    ],
+                    [
+                        340,
+                        198
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

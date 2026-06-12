@@ -1,0 +1,232 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734234,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 45,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.270Z",
+            "updatedAt": "2024-03-01T12:54:05.270Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150101053,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.271Z",
+            "updatedAt": "2024-03-01T12:54:05.271Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        147,
+                        172
+                    ],
+                    [
+                        151,
+                        169
+                    ],
+                    [
+                        146,
+                        165
+                    ],
+                    [
+                        146,
+                        160
+                    ],
+                    [
+                        149,
+                        158
+                    ],
+                    [
+                        149,
+                        156
+                    ],
+                    [
+                        146,
+                        154
+                    ],
+                    [
+                        147,
+                        147
+                    ],
+                    [
+                        142,
+                        142
+                    ],
+                    [
+                        138,
+                        132
+                    ],
+                    [
+                        136,
+                        131
+                    ],
+                    [
+                        133,
+                        133
+                    ],
+                    [
+                        138,
+                        152
+                    ],
+                    [
+                        138,
+                        167
+                    ],
+                    [
+                        144,
+                        172
+                    ],
+                    [
+                        147,
+                        172
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101054,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.271Z",
+            "updatedAt": "2024-03-01T12:54:05.271Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        133,
+                        131
+                    ],
+                    [
+                        151,
+                        172
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101055,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.271Z",
+            "updatedAt": "2024-03-01T12:54:05.271Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        407,
+                        262
+                    ],
+                    [
+                        409,
+                        258
+                    ],
+                    [
+                        408,
+                        251
+                    ],
+                    [
+                        410,
+                        247
+                    ],
+                    [
+                        409,
+                        238
+                    ],
+                    [
+                        414,
+                        231
+                    ],
+                    [
+                        418,
+                        229
+                    ],
+                    [
+                        433,
+                        229
+                    ],
+                    [
+                        441,
+                        231
+                    ],
+                    [
+                        448,
+                        236
+                    ],
+                    [
+                        447,
+                        241
+                    ],
+                    [
+                        449,
+                        243
+                    ],
+                    [
+                        449,
+                        247
+                    ],
+                    [
+                        447,
+                        250
+                    ],
+                    [
+                        444,
+                        269
+                    ],
+                    [
+                        407,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101056,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:05.272Z",
+            "updatedAt": "2024-03-01T12:54:05.272Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        407,
+                        229
+                    ],
+                    [
+                        449,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

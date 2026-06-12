@@ -1,0 +1,154 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734378,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 270,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:17.480Z",
+            "updatedAt": "2024-03-01T12:54:17.480Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150101603,
+            "classId": 6532746,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:17.480Z",
+            "updatedAt": "2024-03-01T12:54:17.480Z",
+            "tags": [],
+            "classTitle": "trash fabric",
+            "points": {
+                "exterior": [
+                    [
+                        165,
+                        34
+                    ],
+                    [
+                        167,
+                        32
+                    ],
+                    [
+                        166,
+                        24
+                    ],
+                    [
+                        153,
+                        13
+                    ],
+                    [
+                        148,
+                        6
+                    ],
+                    [
+                        138,
+                        3
+                    ],
+                    [
+                        132,
+                        3
+                    ],
+                    [
+                        128,
+                        0
+                    ],
+                    [
+                        121,
+                        1
+                    ],
+                    [
+                        121,
+                        5
+                    ],
+                    [
+                        129,
+                        10
+                    ],
+                    [
+                        133,
+                        10
+                    ],
+                    [
+                        135,
+                        14
+                    ],
+                    [
+                        138,
+                        15
+                    ],
+                    [
+                        145,
+                        15
+                    ],
+                    [
+                        145,
+                        18
+                    ],
+                    [
+                        148,
+                        20
+                    ],
+                    [
+                        151,
+                        21
+                    ],
+                    [
+                        158,
+                        27
+                    ],
+                    [
+                        131,
+                        27
+                    ],
+                    [
+                        129,
+                        31
+                    ],
+                    [
+                        131,
+                        34
+                    ],
+                    [
+                        165,
+                        34
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101604,
+            "classId": 6532746,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:17.480Z",
+            "updatedAt": "2024-03-01T12:54:17.480Z",
+            "tags": [],
+            "classTitle": "trash fabric",
+            "points": {
+                "exterior": [
+                    [
+                        121,
+                        0
+                    ],
+                    [
+                        167,
+                        34
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

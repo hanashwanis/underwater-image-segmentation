@@ -1,0 +1,256 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740212,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 35,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:05.192Z",
+            "updatedAt": "2024-03-01T13:01:05.192Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150123443,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:05.193Z",
+            "updatedAt": "2024-03-01T13:01:05.193Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        148
+                    ],
+                    [
+                        2,
+                        146
+                    ],
+                    [
+                        8,
+                        148
+                    ],
+                    [
+                        11,
+                        152
+                    ],
+                    [
+                        13,
+                        161
+                    ],
+                    [
+                        20,
+                        164
+                    ],
+                    [
+                        36,
+                        176
+                    ],
+                    [
+                        59,
+                        195
+                    ],
+                    [
+                        62,
+                        200
+                    ],
+                    [
+                        65,
+                        209
+                    ],
+                    [
+                        69,
+                        217
+                    ],
+                    [
+                        69,
+                        230
+                    ],
+                    [
+                        60,
+                        253
+                    ],
+                    [
+                        60,
+                        269
+                    ],
+                    [
+                        0,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123444,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:05.194Z",
+            "updatedAt": "2024-03-01T13:01:05.194Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        146
+                    ],
+                    [
+                        69,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123445,
+            "classId": 6532742,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:05.195Z",
+            "updatedAt": "2024-03-01T13:01:05.195Z",
+            "tags": [],
+            "classTitle": "animal crab",
+            "points": {
+                "exterior": [
+                    [
+                        182,
+                        60
+                    ],
+                    [
+                        186,
+                        59
+                    ],
+                    [
+                        186,
+                        54
+                    ],
+                    [
+                        188,
+                        50
+                    ],
+                    [
+                        193,
+                        45
+                    ],
+                    [
+                        191,
+                        38
+                    ],
+                    [
+                        188,
+                        35
+                    ],
+                    [
+                        174,
+                        35
+                    ],
+                    [
+                        170,
+                        31
+                    ],
+                    [
+                        165,
+                        32
+                    ],
+                    [
+                        160,
+                        36
+                    ],
+                    [
+                        157,
+                        43
+                    ],
+                    [
+                        159,
+                        50
+                    ],
+                    [
+                        163,
+                        52
+                    ],
+                    [
+                        166,
+                        52
+                    ],
+                    [
+                        170,
+                        48
+                    ],
+                    [
+                        173,
+                        48
+                    ],
+                    [
+                        174,
+                        50
+                    ],
+                    [
+                        178,
+                        49
+                    ],
+                    [
+                        181,
+                        53
+                    ],
+                    [
+                        181,
+                        56
+                    ],
+                    [
+                        178,
+                        59
+                    ],
+                    [
+                        182,
+                        60
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123446,
+            "classId": 6532742,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:05.196Z",
+            "updatedAt": "2024-03-01T13:01:05.196Z",
+            "tags": [],
+            "classTitle": "animal crab",
+            "points": {
+                "exterior": [
+                    [
+                        157,
+                        31
+                    ],
+                    [
+                        193,
+                        60
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

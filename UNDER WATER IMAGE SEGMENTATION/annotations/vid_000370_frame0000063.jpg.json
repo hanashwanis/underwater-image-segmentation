@@ -1,0 +1,102 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18738460,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 370,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:03.435Z",
+            "updatedAt": "2024-03-01T12:59:03.435Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150115856,
+            "classId": 6532749,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:03.436Z",
+            "updatedAt": "2024-03-01T12:59:03.436Z",
+            "tags": [],
+            "classTitle": "trash paper",
+            "points": {
+                "exterior": [
+                    [
+                        205,
+                        213
+                    ],
+                    [
+                        218,
+                        210
+                    ],
+                    [
+                        223,
+                        206
+                    ],
+                    [
+                        227,
+                        205
+                    ],
+                    [
+                        228,
+                        202
+                    ],
+                    [
+                        212,
+                        201
+                    ],
+                    [
+                        201,
+                        203
+                    ],
+                    [
+                        199,
+                        205
+                    ],
+                    [
+                        199,
+                        211
+                    ],
+                    [
+                        205,
+                        213
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150115857,
+            "classId": 6532749,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:03.436Z",
+            "updatedAt": "2024-03-01T12:59:03.436Z",
+            "tags": [],
+            "classTitle": "trash paper",
+            "points": {
+                "exterior": [
+                    [
+                        199,
+                        201
+                    ],
+                    [
+                        228,
+                        213
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

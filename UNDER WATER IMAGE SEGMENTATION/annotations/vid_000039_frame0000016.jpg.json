@@ -1,0 +1,300 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18738011,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 39,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:33.049Z",
+            "updatedAt": "2024-03-01T12:58:33.049Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150114233,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:33.050Z",
+            "updatedAt": "2024-03-01T12:58:33.050Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        267,
+                        254
+                    ],
+                    [
+                        275,
+                        240
+                    ],
+                    [
+                        284,
+                        222
+                    ],
+                    [
+                        284,
+                        214
+                    ],
+                    [
+                        289,
+                        208
+                    ],
+                    [
+                        300,
+                        184
+                    ],
+                    [
+                        310,
+                        169
+                    ],
+                    [
+                        316,
+                        152
+                    ],
+                    [
+                        331,
+                        121
+                    ],
+                    [
+                        334,
+                        106
+                    ],
+                    [
+                        334,
+                        85
+                    ],
+                    [
+                        336,
+                        80
+                    ],
+                    [
+                        342,
+                        75
+                    ],
+                    [
+                        351,
+                        76
+                    ],
+                    [
+                        355,
+                        82
+                    ],
+                    [
+                        356,
+                        105
+                    ],
+                    [
+                        354,
+                        112
+                    ],
+                    [
+                        357,
+                        118
+                    ],
+                    [
+                        357,
+                        168
+                    ],
+                    [
+                        348,
+                        212
+                    ],
+                    [
+                        349,
+                        265
+                    ],
+                    [
+                        347,
+                        269
+                    ],
+                    [
+                        256,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150114234,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:33.050Z",
+            "updatedAt": "2024-03-01T12:58:33.050Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        255,
+                        75
+                    ],
+                    [
+                        357,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150114235,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:33.051Z",
+            "updatedAt": "2024-03-01T12:58:33.051Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        456,
+                        121
+                    ],
+                    [
+                        450,
+                        114
+                    ],
+                    [
+                        451,
+                        107
+                    ],
+                    [
+                        456,
+                        99
+                    ],
+                    [
+                        459,
+                        84
+                    ],
+                    [
+                        455,
+                        92
+                    ],
+                    [
+                        448,
+                        95
+                    ],
+                    [
+                        442,
+                        93
+                    ],
+                    [
+                        437,
+                        88
+                    ],
+                    [
+                        437,
+                        80
+                    ],
+                    [
+                        440,
+                        74
+                    ],
+                    [
+                        441,
+                        67
+                    ],
+                    [
+                        432,
+                        55
+                    ],
+                    [
+                        431,
+                        47
+                    ],
+                    [
+                        432,
+                        44
+                    ],
+                    [
+                        438,
+                        39
+                    ],
+                    [
+                        448,
+                        40
+                    ],
+                    [
+                        453,
+                        37
+                    ],
+                    [
+                        460,
+                        38
+                    ],
+                    [
+                        464,
+                        43
+                    ],
+                    [
+                        467,
+                        52
+                    ],
+                    [
+                        479,
+                        74
+                    ],
+                    [
+                        479,
+                        95
+                    ],
+                    [
+                        476,
+                        106
+                    ],
+                    [
+                        470,
+                        118
+                    ],
+                    [
+                        464,
+                        122
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150114236,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:33.052Z",
+            "updatedAt": "2024-03-01T12:58:33.052Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        431,
+                        37
+                    ],
+                    [
+                        479,
+                        122
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

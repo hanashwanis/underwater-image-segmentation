@@ -1,0 +1,146 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18739451,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 28,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:14.703Z",
+            "updatedAt": "2024-03-01T13:00:14.703Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150119556,
+            "classId": 6532754,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:14.703Z",
+            "updatedAt": "2024-03-01T13:00:14.703Z",
+            "tags": [],
+            "classTitle": "trash branch",
+            "points": {
+                "exterior": [
+                    [
+                        472,
+                        53
+                    ],
+                    [
+                        473,
+                        52
+                    ],
+                    [
+                        472,
+                        50
+                    ],
+                    [
+                        467,
+                        45
+                    ],
+                    [
+                        464,
+                        45
+                    ],
+                    [
+                        457,
+                        39
+                    ],
+                    [
+                        454,
+                        32
+                    ],
+                    [
+                        443,
+                        30
+                    ],
+                    [
+                        428,
+                        30
+                    ],
+                    [
+                        425,
+                        28
+                    ],
+                    [
+                        417,
+                        27
+                    ],
+                    [
+                        392,
+                        27
+                    ],
+                    [
+                        390,
+                        29
+                    ],
+                    [
+                        391,
+                        32
+                    ],
+                    [
+                        420,
+                        32
+                    ],
+                    [
+                        429,
+                        35
+                    ],
+                    [
+                        448,
+                        36
+                    ],
+                    [
+                        451,
+                        37
+                    ],
+                    [
+                        455,
+                        45
+                    ],
+                    [
+                        462,
+                        50
+                    ],
+                    [
+                        472,
+                        53
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150119557,
+            "classId": 6532754,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:14.703Z",
+            "updatedAt": "2024-03-01T13:00:14.703Z",
+            "tags": [],
+            "classTitle": "trash branch",
+            "points": {
+                "exterior": [
+                    [
+                        390,
+                        27
+                    ],
+                    [
+                        473,
+                        53
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

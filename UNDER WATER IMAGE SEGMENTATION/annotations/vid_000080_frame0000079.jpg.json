@@ -1,0 +1,118 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737089,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 80,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:22.753Z",
+            "updatedAt": "2024-03-01T12:57:22.753Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150110963,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:22.753Z",
+            "updatedAt": "2024-03-01T12:57:22.753Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        202,
+                        221
+                    ],
+                    [
+                        215,
+                        211
+                    ],
+                    [
+                        230,
+                        208
+                    ],
+                    [
+                        230,
+                        207
+                    ],
+                    [
+                        223,
+                        206
+                    ],
+                    [
+                        227,
+                        202
+                    ],
+                    [
+                        227,
+                        199
+                    ],
+                    [
+                        223,
+                        197
+                    ],
+                    [
+                        220,
+                        199
+                    ],
+                    [
+                        208,
+                        213
+                    ],
+                    [
+                        208,
+                        215
+                    ],
+                    [
+                        199,
+                        218
+                    ],
+                    [
+                        199,
+                        220
+                    ],
+                    [
+                        202,
+                        221
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110964,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:22.754Z",
+            "updatedAt": "2024-03-01T12:57:22.754Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        199,
+                        197
+                    ],
+                    [
+                        238,
+                        232
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

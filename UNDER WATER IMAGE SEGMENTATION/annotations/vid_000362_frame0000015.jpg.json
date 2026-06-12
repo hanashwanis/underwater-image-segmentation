@@ -1,0 +1,106 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735511,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 362,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:36.186Z",
+            "updatedAt": "2024-03-01T12:55:36.186Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150105520,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:36.187Z",
+            "updatedAt": "2024-03-01T12:55:36.187Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        281,
+                        56
+                    ],
+                    [
+                        285,
+                        52
+                    ],
+                    [
+                        285,
+                        45
+                    ],
+                    [
+                        279,
+                        40
+                    ],
+                    [
+                        273,
+                        40
+                    ],
+                    [
+                        268,
+                        43
+                    ],
+                    [
+                        265,
+                        47
+                    ],
+                    [
+                        259,
+                        48
+                    ],
+                    [
+                        257,
+                        50
+                    ],
+                    [
+                        263,
+                        56
+                    ],
+                    [
+                        281,
+                        56
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150105521,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:36.187Z",
+            "updatedAt": "2024-03-01T12:55:36.187Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        257,
+                        40
+                    ],
+                    [
+                        285,
+                        56
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,138 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736330,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 331,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:31.640Z",
+            "updatedAt": "2024-03-01T12:56:31.640Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150108341,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:31.640Z",
+            "updatedAt": "2024-03-01T12:56:31.640Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        398,
+                        253
+                    ],
+                    [
+                        402,
+                        252
+                    ],
+                    [
+                        407,
+                        246
+                    ],
+                    [
+                        410,
+                        239
+                    ],
+                    [
+                        410,
+                        232
+                    ],
+                    [
+                        405,
+                        222
+                    ],
+                    [
+                        405,
+                        219
+                    ],
+                    [
+                        392,
+                        201
+                    ],
+                    [
+                        390,
+                        194
+                    ],
+                    [
+                        386,
+                        188
+                    ],
+                    [
+                        376,
+                        179
+                    ],
+                    [
+                        368,
+                        179
+                    ],
+                    [
+                        356,
+                        184
+                    ],
+                    [
+                        350,
+                        191
+                    ],
+                    [
+                        350,
+                        201
+                    ],
+                    [
+                        352,
+                        209
+                    ],
+                    [
+                        371,
+                        236
+                    ],
+                    [
+                        387,
+                        252
+                    ],
+                    [
+                        398,
+                        253
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150108342,
+            "classId": 6532750,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:31.640Z",
+            "updatedAt": "2024-03-01T12:56:31.640Z",
+            "tags": [],
+            "classTitle": "trash plastic",
+            "points": {
+                "exterior": [
+                    [
+                        350,
+                        179
+                    ],
+                    [
+                        410,
+                        253
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,146 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736832,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 149,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:06.803Z",
+            "updatedAt": "2024-03-01T12:57:06.803Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150110092,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:06.804Z",
+            "updatedAt": "2024-03-01T12:57:06.804Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        31,
+                        356
+                    ],
+                    [
+                        24,
+                        356
+                    ],
+                    [
+                        22,
+                        359
+                    ],
+                    [
+                        0,
+                        359
+                    ],
+                    [
+                        1,
+                        229
+                    ],
+                    [
+                        15,
+                        242
+                    ],
+                    [
+                        20,
+                        242
+                    ],
+                    [
+                        28,
+                        253
+                    ],
+                    [
+                        34,
+                        255
+                    ],
+                    [
+                        38,
+                        260
+                    ],
+                    [
+                        39,
+                        270
+                    ],
+                    [
+                        43,
+                        273
+                    ],
+                    [
+                        55,
+                        272
+                    ],
+                    [
+                        58,
+                        274
+                    ],
+                    [
+                        75,
+                        274
+                    ],
+                    [
+                        79,
+                        279
+                    ],
+                    [
+                        82,
+                        287
+                    ],
+                    [
+                        87,
+                        293
+                    ],
+                    [
+                        95,
+                        299
+                    ],
+                    [
+                        96,
+                        359
+                    ],
+                    [
+                        33,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110093,
+            "classId": 6532755,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:06.804Z",
+            "updatedAt": "2024-03-01T12:57:06.804Z",
+            "tags": [],
+            "classTitle": "trash wreckage",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        229
+                    ],
+                    [
+                        96,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

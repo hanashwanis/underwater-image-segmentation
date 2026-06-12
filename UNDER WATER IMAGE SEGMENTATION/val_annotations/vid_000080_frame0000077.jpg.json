@@ -1,0 +1,196 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18739845,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 80,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:40.787Z",
+            "updatedAt": "2024-03-01T13:00:40.787Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150121606,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:40.788Z",
+            "updatedAt": "2024-03-01T13:00:40.788Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        209,
+                        252
+                    ],
+                    [
+                        221,
+                        247
+                    ],
+                    [
+                        228,
+                        242
+                    ],
+                    [
+                        230,
+                        240
+                    ],
+                    [
+                        232,
+                        230
+                    ],
+                    [
+                        226,
+                        230
+                    ],
+                    [
+                        213,
+                        247
+                    ],
+                    [
+                        207,
+                        251
+                    ],
+                    [
+                        209,
+                        252
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150121607,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:40.788Z",
+            "updatedAt": "2024-03-01T13:00:40.788Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        207,
+                        230
+                    ],
+                    [
+                        232,
+                        252
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150121608,
+            "classId": 6532754,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:40.789Z",
+            "updatedAt": "2024-03-01T13:00:40.789Z",
+            "tags": [],
+            "classTitle": "trash branch",
+            "points": {
+                "exterior": [
+                    [
+                        312,
+                        106
+                    ],
+                    [
+                        323,
+                        100
+                    ],
+                    [
+                        332,
+                        91
+                    ],
+                    [
+                        333,
+                        88
+                    ],
+                    [
+                        332,
+                        44
+                    ],
+                    [
+                        328,
+                        41
+                    ],
+                    [
+                        306,
+                        42
+                    ],
+                    [
+                        293,
+                        51
+                    ],
+                    [
+                        287,
+                        58
+                    ],
+                    [
+                        288,
+                        97
+                    ],
+                    [
+                        292,
+                        100
+                    ],
+                    [
+                        297,
+                        100
+                    ],
+                    [
+                        305,
+                        106
+                    ],
+                    [
+                        312,
+                        106
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150121609,
+            "classId": 6532754,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:00:40.789Z",
+            "updatedAt": "2024-03-01T13:00:40.789Z",
+            "tags": [],
+            "classTitle": "trash branch",
+            "points": {
+                "exterior": [
+                    [
+                        287,
+                        41
+                    ],
+                    [
+                        333,
+                        106
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

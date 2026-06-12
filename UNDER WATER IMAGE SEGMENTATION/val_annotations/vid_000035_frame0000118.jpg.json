@@ -1,0 +1,114 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740152,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 35,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.270Z",
+            "updatedAt": "2024-03-01T13:01:01.270Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150123181,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.271Z",
+            "updatedAt": "2024-03-01T13:01:01.271Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        227,
+                        189
+                    ],
+                    [
+                        233,
+                        188
+                    ],
+                    [
+                        239,
+                        182
+                    ],
+                    [
+                        227,
+                        168
+                    ],
+                    [
+                        222,
+                        156
+                    ],
+                    [
+                        214,
+                        156
+                    ],
+                    [
+                        208,
+                        161
+                    ],
+                    [
+                        207,
+                        166
+                    ],
+                    [
+                        213,
+                        171
+                    ],
+                    [
+                        215,
+                        177
+                    ],
+                    [
+                        222,
+                        188
+                    ],
+                    [
+                        224,
+                        189
+                    ],
+                    [
+                        227,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123182,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:01.271Z",
+            "updatedAt": "2024-03-01T13:01:01.271Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        207,
+                        156
+                    ],
+                    [
+                        239,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,264 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18738185,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 338,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:45.341Z",
+            "updatedAt": "2024-03-01T12:58:45.341Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150114864,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:45.341Z",
+            "updatedAt": "2024-03-01T12:58:45.341Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        125
+                    ],
+                    [
+                        2,
+                        120
+                    ],
+                    [
+                        5,
+                        120
+                    ],
+                    [
+                        11,
+                        116
+                    ],
+                    [
+                        24,
+                        113
+                    ],
+                    [
+                        26,
+                        111
+                    ],
+                    [
+                        42,
+                        108
+                    ],
+                    [
+                        47,
+                        104
+                    ],
+                    [
+                        52,
+                        104
+                    ],
+                    [
+                        54,
+                        106
+                    ],
+                    [
+                        65,
+                        106
+                    ],
+                    [
+                        92,
+                        99
+                    ],
+                    [
+                        95,
+                        99
+                    ],
+                    [
+                        96,
+                        101
+                    ],
+                    [
+                        105,
+                        120
+                    ],
+                    [
+                        110,
+                        136
+                    ],
+                    [
+                        114,
+                        143
+                    ],
+                    [
+                        115,
+                        149
+                    ],
+                    [
+                        124,
+                        170
+                    ],
+                    [
+                        130,
+                        195
+                    ],
+                    [
+                        132,
+                        196
+                    ],
+                    [
+                        135,
+                        202
+                    ],
+                    [
+                        139,
+                        214
+                    ],
+                    [
+                        148,
+                        226
+                    ],
+                    [
+                        150,
+                        234
+                    ],
+                    [
+                        148,
+                        249
+                    ],
+                    [
+                        142,
+                        255
+                    ],
+                    [
+                        142,
+                        265
+                    ],
+                    [
+                        139,
+                        269
+                    ],
+                    [
+                        0,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150114865,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:45.342Z",
+            "updatedAt": "2024-03-01T12:58:45.342Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        99
+                    ],
+                    [
+                        150,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150114866,
+            "classId": 6532751,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:45.342Z",
+            "updatedAt": "2024-03-01T12:58:45.342Z",
+            "tags": [],
+            "classTitle": "trash rubber",
+            "points": {
+                "exterior": [
+                    [
+                        292,
+                        119
+                    ],
+                    [
+                        299,
+                        113
+                    ],
+                    [
+                        299,
+                        107
+                    ],
+                    [
+                        297,
+                        103
+                    ],
+                    [
+                        295,
+                        101
+                    ],
+                    [
+                        287,
+                        102
+                    ],
+                    [
+                        282,
+                        110
+                    ],
+                    [
+                        282,
+                        116
+                    ],
+                    [
+                        285,
+                        118
+                    ],
+                    [
+                        292,
+                        119
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150114867,
+            "classId": 6532751,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:45.342Z",
+            "updatedAt": "2024-03-01T12:58:45.342Z",
+            "tags": [],
+            "classTitle": "trash rubber",
+            "points": {
+                "exterior": [
+                    [
+                        282,
+                        101
+                    ],
+                    [
+                        299,
+                        119
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

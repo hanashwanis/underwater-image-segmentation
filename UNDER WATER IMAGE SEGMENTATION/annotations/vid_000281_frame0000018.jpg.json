@@ -1,0 +1,138 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734256,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 281,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:07.363Z",
+            "updatedAt": "2024-03-01T12:54:07.363Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150101142,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:07.364Z",
+            "updatedAt": "2024-03-01T12:54:07.364Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        280,
+                        181
+                    ],
+                    [
+                        287,
+                        179
+                    ],
+                    [
+                        289,
+                        176
+                    ],
+                    [
+                        292,
+                        153
+                    ],
+                    [
+                        291,
+                        147
+                    ],
+                    [
+                        289,
+                        142
+                    ],
+                    [
+                        273,
+                        138
+                    ],
+                    [
+                        269,
+                        139
+                    ],
+                    [
+                        254,
+                        136
+                    ],
+                    [
+                        237,
+                        136
+                    ],
+                    [
+                        223,
+                        146
+                    ],
+                    [
+                        224,
+                        148
+                    ],
+                    [
+                        222,
+                        152
+                    ],
+                    [
+                        222,
+                        170
+                    ],
+                    [
+                        227,
+                        175
+                    ],
+                    [
+                        239,
+                        178
+                    ],
+                    [
+                        263,
+                        177
+                    ],
+                    [
+                        269,
+                        181
+                    ],
+                    [
+                        280,
+                        181
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101143,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:07.364Z",
+            "updatedAt": "2024-03-01T12:54:07.364Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        222,
+                        136
+                    ],
+                    [
+                        292,
+                        181
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

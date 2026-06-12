@@ -1,0 +1,170 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734728,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 438,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:41.968Z",
+            "updatedAt": "2024-03-01T12:54:41.968Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150102787,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:41.968Z",
+            "updatedAt": "2024-03-01T12:54:41.968Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        221,
+                        318
+                    ],
+                    [
+                        222,
+                        278
+                    ],
+                    [
+                        221,
+                        274
+                    ],
+                    [
+                        223,
+                        260
+                    ],
+                    [
+                        222,
+                        224
+                    ],
+                    [
+                        224,
+                        216
+                    ],
+                    [
+                        223,
+                        171
+                    ],
+                    [
+                        220,
+                        154
+                    ],
+                    [
+                        220,
+                        145
+                    ],
+                    [
+                        216,
+                        129
+                    ],
+                    [
+                        212,
+                        121
+                    ],
+                    [
+                        207,
+                        115
+                    ],
+                    [
+                        199,
+                        113
+                    ],
+                    [
+                        190,
+                        117
+                    ],
+                    [
+                        184,
+                        123
+                    ],
+                    [
+                        180,
+                        131
+                    ],
+                    [
+                        179,
+                        137
+                    ],
+                    [
+                        176,
+                        174
+                    ],
+                    [
+                        177,
+                        204
+                    ],
+                    [
+                        174,
+                        230
+                    ],
+                    [
+                        176,
+                        255
+                    ],
+                    [
+                        176,
+                        278
+                    ],
+                    [
+                        174,
+                        280
+                    ],
+                    [
+                        174,
+                        292
+                    ],
+                    [
+                        176,
+                        298
+                    ],
+                    [
+                        176,
+                        318
+                    ],
+                    [
+                        221,
+                        318
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150102788,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:41.968Z",
+            "updatedAt": "2024-03-01T12:54:41.968Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        174,
+                        113
+                    ],
+                    [
+                        224,
+                        318
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

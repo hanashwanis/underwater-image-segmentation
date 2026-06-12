@@ -1,0 +1,236 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740226,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 210,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:07.180Z",
+            "updatedAt": "2024-03-01T13:01:07.180Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150123510,
+            "classId": 6532746,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:07.180Z",
+            "updatedAt": "2024-03-01T13:01:07.180Z",
+            "tags": [],
+            "classTitle": "trash fabric",
+            "points": {
+                "exterior": [
+                    [
+                        2,
+                        308
+                    ],
+                    [
+                        24,
+                        285
+                    ],
+                    [
+                        34,
+                        272
+                    ],
+                    [
+                        50,
+                        257
+                    ],
+                    [
+                        60,
+                        243
+                    ],
+                    [
+                        82,
+                        219
+                    ],
+                    [
+                        83,
+                        215
+                    ],
+                    [
+                        91,
+                        207
+                    ],
+                    [
+                        91,
+                        203
+                    ],
+                    [
+                        90,
+                        200
+                    ],
+                    [
+                        84,
+                        199
+                    ],
+                    [
+                        81,
+                        201
+                    ],
+                    [
+                        51,
+                        238
+                    ],
+                    [
+                        46,
+                        242
+                    ],
+                    [
+                        39,
+                        253
+                    ],
+                    [
+                        26,
+                        264
+                    ],
+                    [
+                        18,
+                        274
+                    ],
+                    [
+                        14,
+                        276
+                    ],
+                    [
+                        10,
+                        283
+                    ],
+                    [
+                        0,
+                        293
+                    ],
+                    [
+                        0,
+                        308
+                    ],
+                    [
+                        2,
+                        308
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123511,
+            "classId": 6532746,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:07.181Z",
+            "updatedAt": "2024-03-01T13:01:07.181Z",
+            "tags": [],
+            "classTitle": "trash fabric",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        199
+                    ],
+                    [
+                        91,
+                        308
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123512,
+            "classId": 6532742,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:07.181Z",
+            "updatedAt": "2024-03-01T13:01:07.181Z",
+            "tags": [],
+            "classTitle": "animal crab",
+            "points": {
+                "exterior": [
+                    [
+                        139,
+                        299
+                    ],
+                    [
+                        144,
+                        297
+                    ],
+                    [
+                        144,
+                        288
+                    ],
+                    [
+                        141,
+                        285
+                    ],
+                    [
+                        142,
+                        283
+                    ],
+                    [
+                        141,
+                        279
+                    ],
+                    [
+                        137,
+                        280
+                    ],
+                    [
+                        131,
+                        287
+                    ],
+                    [
+                        131,
+                        296
+                    ],
+                    [
+                        134,
+                        299
+                    ],
+                    [
+                        139,
+                        299
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150123513,
+            "classId": 6532742,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:07.182Z",
+            "updatedAt": "2024-03-01T13:01:07.182Z",
+            "tags": [],
+            "classTitle": "animal crab",
+            "points": {
+                "exterior": [
+                    [
+                        131,
+                        279
+                    ],
+                    [
+                        144,
+                        299
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

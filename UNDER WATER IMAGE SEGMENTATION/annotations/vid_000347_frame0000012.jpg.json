@@ -1,0 +1,126 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737773,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 347,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:14.275Z",
+            "updatedAt": "2024-03-01T12:58:14.275Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150113345,
+            "classId": 6532744,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:14.276Z",
+            "updatedAt": "2024-03-01T12:58:14.276Z",
+            "tags": [],
+            "classTitle": "animal etc",
+            "points": {
+                "exterior": [
+                    [
+                        5,
+                        240
+                    ],
+                    [
+                        7,
+                        238
+                    ],
+                    [
+                        14,
+                        238
+                    ],
+                    [
+                        22,
+                        230
+                    ],
+                    [
+                        22,
+                        224
+                    ],
+                    [
+                        14,
+                        217
+                    ],
+                    [
+                        15,
+                        211
+                    ],
+                    [
+                        13,
+                        206
+                    ],
+                    [
+                        9,
+                        209
+                    ],
+                    [
+                        8,
+                        216
+                    ],
+                    [
+                        12,
+                        225
+                    ],
+                    [
+                        9,
+                        229
+                    ],
+                    [
+                        0,
+                        233
+                    ],
+                    [
+                        0,
+                        238
+                    ],
+                    [
+                        2,
+                        237
+                    ],
+                    [
+                        5,
+                        240
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150113346,
+            "classId": 6532744,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:14.276Z",
+            "updatedAt": "2024-03-01T12:58:14.276Z",
+            "tags": [],
+            "classTitle": "animal etc",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        206
+                    ],
+                    [
+                        22,
+                        240
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

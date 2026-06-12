@@ -1,0 +1,134 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737061,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 432,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:20.688Z",
+            "updatedAt": "2024-03-01T12:57:20.688Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150110863,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:20.688Z",
+            "updatedAt": "2024-03-01T12:57:20.688Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        474,
+                        200
+                    ],
+                    [
+                        465,
+                        194
+                    ],
+                    [
+                        463,
+                        177
+                    ],
+                    [
+                        461,
+                        173
+                    ],
+                    [
+                        458,
+                        171
+                    ],
+                    [
+                        454,
+                        167
+                    ],
+                    [
+                        454,
+                        164
+                    ],
+                    [
+                        456,
+                        163
+                    ],
+                    [
+                        454,
+                        160
+                    ],
+                    [
+                        456,
+                        146
+                    ],
+                    [
+                        458,
+                        144
+                    ],
+                    [
+                        468,
+                        141
+                    ],
+                    [
+                        473,
+                        141
+                    ],
+                    [
+                        474,
+                        143
+                    ],
+                    [
+                        475,
+                        142
+                    ],
+                    [
+                        477,
+                        144
+                    ],
+                    [
+                        479,
+                        144
+                    ],
+                    [
+                        479,
+                        200
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110864,
+            "classId": 6532739,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:20.688Z",
+            "updatedAt": "2024-03-01T12:57:20.688Z",
+            "tags": [],
+            "classTitle": "animal fish",
+            "points": {
+                "exterior": [
+                    [
+                        454,
+                        141
+                    ],
+                    [
+                        479,
+                        200
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

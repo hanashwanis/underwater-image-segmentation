@@ -1,0 +1,308 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735487,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 285,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.201Z",
+            "updatedAt": "2024-03-01T12:55:34.201Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150105447,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.202Z",
+            "updatedAt": "2024-03-01T12:55:34.202Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        1,
+                        224
+                    ],
+                    [
+                        9,
+                        223
+                    ],
+                    [
+                        19,
+                        217
+                    ],
+                    [
+                        31,
+                        218
+                    ],
+                    [
+                        32,
+                        216
+                    ],
+                    [
+                        34,
+                        216
+                    ],
+                    [
+                        35,
+                        219
+                    ],
+                    [
+                        34,
+                        220
+                    ],
+                    [
+                        41,
+                        223
+                    ],
+                    [
+                        44,
+                        228
+                    ],
+                    [
+                        43,
+                        239
+                    ],
+                    [
+                        46,
+                        238
+                    ],
+                    [
+                        47,
+                        242
+                    ],
+                    [
+                        47,
+                        254
+                    ],
+                    [
+                        49,
+                        255
+                    ],
+                    [
+                        51,
+                        253
+                    ],
+                    [
+                        54,
+                        255
+                    ],
+                    [
+                        62,
+                        248
+                    ],
+                    [
+                        68,
+                        248
+                    ],
+                    [
+                        72,
+                        253
+                    ],
+                    [
+                        75,
+                        262
+                    ],
+                    [
+                        75,
+                        273
+                    ],
+                    [
+                        79,
+                        289
+                    ],
+                    [
+                        79,
+                        306
+                    ],
+                    [
+                        82,
+                        325
+                    ],
+                    [
+                        81,
+                        328
+                    ],
+                    [
+                        84,
+                        336
+                    ],
+                    [
+                        84,
+                        343
+                    ],
+                    [
+                        86,
+                        349
+                    ],
+                    [
+                        86,
+                        359
+                    ],
+                    [
+                        0,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150105448,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.202Z",
+            "updatedAt": "2024-03-01T12:55:34.202Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        216
+                    ],
+                    [
+                        86,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150105449,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.203Z",
+            "updatedAt": "2024-03-01T12:55:34.203Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        365,
+                        170
+                    ],
+                    [
+                        372,
+                        165
+                    ],
+                    [
+                        376,
+                        158
+                    ],
+                    [
+                        378,
+                        150
+                    ],
+                    [
+                        386,
+                        146
+                    ],
+                    [
+                        389,
+                        142
+                    ],
+                    [
+                        390,
+                        136
+                    ],
+                    [
+                        388,
+                        131
+                    ],
+                    [
+                        382,
+                        126
+                    ],
+                    [
+                        370,
+                        123
+                    ],
+                    [
+                        342,
+                        122
+                    ],
+                    [
+                        338,
+                        124
+                    ],
+                    [
+                        334,
+                        128
+                    ],
+                    [
+                        332,
+                        133
+                    ],
+                    [
+                        333,
+                        142
+                    ],
+                    [
+                        336,
+                        149
+                    ],
+                    [
+                        342,
+                        154
+                    ],
+                    [
+                        349,
+                        159
+                    ],
+                    [
+                        358,
+                        169
+                    ],
+                    [
+                        365,
+                        170
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150105450,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:34.203Z",
+            "updatedAt": "2024-03-01T12:55:34.203Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        332,
+                        122
+                    ],
+                    [
+                        390,
+                        170
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

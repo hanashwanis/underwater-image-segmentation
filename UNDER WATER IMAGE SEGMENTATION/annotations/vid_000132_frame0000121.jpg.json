@@ -1,0 +1,212 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737234,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 132,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:33.092Z",
+            "updatedAt": "2024-03-01T12:57:33.092Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150111479,
+            "classId": 6532741,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:33.093Z",
+            "updatedAt": "2024-03-01T12:57:33.093Z",
+            "tags": [],
+            "classTitle": "animal shells",
+            "points": {
+                "exterior": [
+                    [
+                        120,
+                        184
+                    ],
+                    [
+                        127,
+                        181
+                    ],
+                    [
+                        130,
+                        177
+                    ],
+                    [
+                        130,
+                        172
+                    ],
+                    [
+                        128,
+                        169
+                    ],
+                    [
+                        123,
+                        169
+                    ],
+                    [
+                        118,
+                        173
+                    ],
+                    [
+                        113,
+                        174
+                    ],
+                    [
+                        111,
+                        177
+                    ],
+                    [
+                        111,
+                        181
+                    ],
+                    [
+                        115,
+                        184
+                    ],
+                    [
+                        120,
+                        184
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150111480,
+            "classId": 6532741,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:33.093Z",
+            "updatedAt": "2024-03-01T12:57:33.093Z",
+            "tags": [],
+            "classTitle": "animal shells",
+            "points": {
+                "exterior": [
+                    [
+                        111,
+                        169
+                    ],
+                    [
+                        130,
+                        184
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150111481,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:33.093Z",
+            "updatedAt": "2024-03-01T12:57:33.093Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        63,
+                        261
+                    ],
+                    [
+                        68,
+                        257
+                    ],
+                    [
+                        69,
+                        252
+                    ],
+                    [
+                        66,
+                        247
+                    ],
+                    [
+                        61,
+                        246
+                    ],
+                    [
+                        58,
+                        242
+                    ],
+                    [
+                        52,
+                        238
+                    ],
+                    [
+                        42,
+                        241
+                    ],
+                    [
+                        34,
+                        251
+                    ],
+                    [
+                        34,
+                        255
+                    ],
+                    [
+                        37,
+                        258
+                    ],
+                    [
+                        40,
+                        259
+                    ],
+                    [
+                        44,
+                        257
+                    ],
+                    [
+                        48,
+                        261
+                    ],
+                    [
+                        63,
+                        261
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150111482,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:33.094Z",
+            "updatedAt": "2024-03-01T12:57:33.094Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        34,
+                        238
+                    ],
+                    [
+                        69,
+                        261
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,228 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737010,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 80,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.648Z",
+            "updatedAt": "2024-03-01T12:57:18.648Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150110680,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.648Z",
+            "updatedAt": "2024-03-01T12:57:18.648Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        105,
+                        201
+                    ],
+                    [
+                        132,
+                        189
+                    ],
+                    [
+                        136,
+                        185
+                    ],
+                    [
+                        137,
+                        180
+                    ],
+                    [
+                        135,
+                        178
+                    ],
+                    [
+                        128,
+                        179
+                    ],
+                    [
+                        116,
+                        188
+                    ],
+                    [
+                        108,
+                        190
+                    ],
+                    [
+                        98,
+                        199
+                    ],
+                    [
+                        101,
+                        201
+                    ],
+                    [
+                        105,
+                        201
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110681,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.649Z",
+            "updatedAt": "2024-03-01T12:57:18.649Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        98,
+                        178
+                    ],
+                    [
+                        137,
+                        201
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110682,
+            "classId": 6532754,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.649Z",
+            "updatedAt": "2024-03-01T12:57:18.649Z",
+            "tags": [],
+            "classTitle": "trash branch",
+            "points": {
+                "exterior": [
+                    [
+                        226,
+                        71
+                    ],
+                    [
+                        238,
+                        63
+                    ],
+                    [
+                        249,
+                        52
+                    ],
+                    [
+                        243,
+                        20
+                    ],
+                    [
+                        241,
+                        16
+                    ],
+                    [
+                        241,
+                        7
+                    ],
+                    [
+                        239,
+                        4
+                    ],
+                    [
+                        218,
+                        5
+                    ],
+                    [
+                        212,
+                        9
+                    ],
+                    [
+                        209,
+                        14
+                    ],
+                    [
+                        205,
+                        16
+                    ],
+                    [
+                        200,
+                        22
+                    ],
+                    [
+                        200,
+                        33
+                    ],
+                    [
+                        203,
+                        39
+                    ],
+                    [
+                        203,
+                        49
+                    ],
+                    [
+                        207,
+                        57
+                    ],
+                    [
+                        207,
+                        60
+                    ],
+                    [
+                        218,
+                        68
+                    ],
+                    [
+                        223,
+                        71
+                    ],
+                    [
+                        226,
+                        71
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110683,
+            "classId": 6532754,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:18.649Z",
+            "updatedAt": "2024-03-01T12:57:18.649Z",
+            "tags": [],
+            "classTitle": "trash branch",
+            "points": {
+                "exterior": [
+                    [
+                        200,
+                        4
+                    ],
+                    [
+                        249,
+                        71
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

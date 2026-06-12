@@ -1,0 +1,204 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18740375,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 79,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:17.003Z",
+            "updatedAt": "2024-03-01T13:01:17.003Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150124228,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:17.004Z",
+            "updatedAt": "2024-03-01T13:01:17.004Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        150,
+                        203
+                    ],
+                    [
+                        165,
+                        198
+                    ],
+                    [
+                        180,
+                        197
+                    ],
+                    [
+                        183,
+                        196
+                    ],
+                    [
+                        183,
+                        193
+                    ],
+                    [
+                        180,
+                        191
+                    ],
+                    [
+                        161,
+                        191
+                    ],
+                    [
+                        145,
+                        195
+                    ],
+                    [
+                        142,
+                        198
+                    ],
+                    [
+                        142,
+                        201
+                    ],
+                    [
+                        145,
+                        203
+                    ],
+                    [
+                        150,
+                        203
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150124229,
+            "classId": 6532743,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:17.004Z",
+            "updatedAt": "2024-03-01T13:01:17.004Z",
+            "tags": [],
+            "classTitle": "animal eel",
+            "points": {
+                "exterior": [
+                    [
+                        142,
+                        191
+                    ],
+                    [
+                        183,
+                        203
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150124230,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:17.004Z",
+            "updatedAt": "2024-03-01T13:01:17.004Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        221,
+                        119
+                    ],
+                    [
+                        221,
+                        118
+                    ],
+                    [
+                        219,
+                        116
+                    ],
+                    [
+                        219,
+                        107
+                    ],
+                    [
+                        221,
+                        105
+                    ],
+                    [
+                        218,
+                        99
+                    ],
+                    [
+                        219,
+                        83
+                    ],
+                    [
+                        215,
+                        78
+                    ],
+                    [
+                        194,
+                        77
+                    ],
+                    [
+                        189,
+                        82
+                    ],
+                    [
+                        189,
+                        113
+                    ],
+                    [
+                        195,
+                        118
+                    ],
+                    [
+                        221,
+                        119
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150124231,
+            "classId": 6532752,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T13:01:17.005Z",
+            "updatedAt": "2024-03-01T13:01:17.005Z",
+            "tags": [],
+            "classTitle": "trash wood",
+            "points": {
+                "exterior": [
+                    [
+                        189,
+                        77
+                    ],
+                    [
+                        221,
+                        119
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

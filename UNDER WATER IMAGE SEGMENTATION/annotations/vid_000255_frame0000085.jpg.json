@@ -1,0 +1,154 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18733814,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 255,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:36.189Z",
+            "updatedAt": "2024-03-01T12:53:36.189Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150099692,
+            "classId": 6532748,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:36.191Z",
+            "updatedAt": "2024-03-01T12:53:36.191Z",
+            "tags": [],
+            "classTitle": "trash metal",
+            "points": {
+                "exterior": [
+                    [
+                        88,
+                        189
+                    ],
+                    [
+                        91,
+                        187
+                    ],
+                    [
+                        90,
+                        180
+                    ],
+                    [
+                        88,
+                        178
+                    ],
+                    [
+                        80,
+                        178
+                    ],
+                    [
+                        78,
+                        174
+                    ],
+                    [
+                        67,
+                        168
+                    ],
+                    [
+                        56,
+                        164
+                    ],
+                    [
+                        31,
+                        161
+                    ],
+                    [
+                        14,
+                        156
+                    ],
+                    [
+                        5,
+                        151
+                    ],
+                    [
+                        0,
+                        154
+                    ],
+                    [
+                        0,
+                        161
+                    ],
+                    [
+                        3,
+                        163
+                    ],
+                    [
+                        8,
+                        167
+                    ],
+                    [
+                        15,
+                        169
+                    ],
+                    [
+                        21,
+                        173
+                    ],
+                    [
+                        24,
+                        173
+                    ],
+                    [
+                        32,
+                        177
+                    ],
+                    [
+                        49,
+                        179
+                    ],
+                    [
+                        55,
+                        184
+                    ],
+                    [
+                        64,
+                        187
+                    ],
+                    [
+                        88,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150099693,
+            "classId": 6532748,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:53:36.191Z",
+            "updatedAt": "2024-03-01T12:53:36.191Z",
+            "tags": [],
+            "classTitle": "trash metal",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        151
+                    ],
+                    [
+                        91,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

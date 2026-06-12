@@ -1,0 +1,264 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735658,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 285,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:45.934Z",
+            "updatedAt": "2024-03-01T12:55:45.934Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150106005,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:45.934Z",
+            "updatedAt": "2024-03-01T12:55:45.934Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        1,
+                        224
+                    ],
+                    [
+                        6,
+                        224
+                    ],
+                    [
+                        11,
+                        220
+                    ],
+                    [
+                        18,
+                        218
+                    ],
+                    [
+                        32,
+                        220
+                    ],
+                    [
+                        40,
+                        224
+                    ],
+                    [
+                        44,
+                        229
+                    ],
+                    [
+                        53,
+                        242
+                    ],
+                    [
+                        57,
+                        244
+                    ],
+                    [
+                        67,
+                        244
+                    ],
+                    [
+                        71,
+                        246
+                    ],
+                    [
+                        81,
+                        258
+                    ],
+                    [
+                        80,
+                        264
+                    ],
+                    [
+                        77,
+                        267
+                    ],
+                    [
+                        80,
+                        271
+                    ],
+                    [
+                        78,
+                        273
+                    ],
+                    [
+                        80,
+                        277
+                    ],
+                    [
+                        80,
+                        290
+                    ],
+                    [
+                        83,
+                        298
+                    ],
+                    [
+                        83,
+                        321
+                    ],
+                    [
+                        85,
+                        324
+                    ],
+                    [
+                        87,
+                        337
+                    ],
+                    [
+                        91,
+                        349
+                    ],
+                    [
+                        91,
+                        359
+                    ],
+                    [
+                        0,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150106006,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:45.935Z",
+            "updatedAt": "2024-03-01T12:55:45.935Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        218
+                    ],
+                    [
+                        91,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150106007,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:45.935Z",
+            "updatedAt": "2024-03-01T12:55:45.935Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        365,
+                        165
+                    ],
+                    [
+                        374,
+                        161
+                    ],
+                    [
+                        379,
+                        155
+                    ],
+                    [
+                        383,
+                        144
+                    ],
+                    [
+                        384,
+                        135
+                    ],
+                    [
+                        381,
+                        128
+                    ],
+                    [
+                        374,
+                        123
+                    ],
+                    [
+                        357,
+                        123
+                    ],
+                    [
+                        338,
+                        131
+                    ],
+                    [
+                        332,
+                        137
+                    ],
+                    [
+                        331,
+                        142
+                    ],
+                    [
+                        338,
+                        156
+                    ],
+                    [
+                        343,
+                        160
+                    ],
+                    [
+                        352,
+                        165
+                    ],
+                    [
+                        365,
+                        165
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150106008,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:55:45.935Z",
+            "updatedAt": "2024-03-01T12:55:45.935Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        331,
+                        123
+                    ],
+                    [
+                        384,
+                        165
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

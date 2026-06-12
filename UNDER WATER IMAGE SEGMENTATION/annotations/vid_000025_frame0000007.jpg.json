@@ -1,0 +1,114 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736980,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 25,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:16.833Z",
+            "updatedAt": "2024-03-01T12:57:16.833Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150110591,
+            "classId": 6532740,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:16.834Z",
+            "updatedAt": "2024-03-01T12:57:16.834Z",
+            "tags": [],
+            "classTitle": "animal starfish",
+            "points": {
+                "exterior": [
+                    [
+                        299,
+                        177
+                    ],
+                    [
+                        304,
+                        175
+                    ],
+                    [
+                        304,
+                        171
+                    ],
+                    [
+                        302,
+                        168
+                    ],
+                    [
+                        292,
+                        167
+                    ],
+                    [
+                        289,
+                        169
+                    ],
+                    [
+                        285,
+                        168
+                    ],
+                    [
+                        281,
+                        171
+                    ],
+                    [
+                        281,
+                        174
+                    ],
+                    [
+                        284,
+                        175
+                    ],
+                    [
+                        289,
+                        174
+                    ],
+                    [
+                        291,
+                        176
+                    ],
+                    [
+                        299,
+                        177
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150110592,
+            "classId": 6532740,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:57:16.834Z",
+            "updatedAt": "2024-03-01T12:57:16.834Z",
+            "tags": [],
+            "classTitle": "animal starfish",
+            "points": {
+                "exterior": [
+                    [
+                        281,
+                        167
+                    ],
+                    [
+                        304,
+                        177
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,126 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734905,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 255,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:54.092Z",
+            "updatedAt": "2024-03-01T12:54:54.092Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150103386,
+            "classId": 6532748,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:54.092Z",
+            "updatedAt": "2024-03-01T12:54:54.092Z",
+            "tags": [],
+            "classTitle": "trash metal",
+            "points": {
+                "exterior": [
+                    [
+                        412,
+                        191
+                    ],
+                    [
+                        417,
+                        186
+                    ],
+                    [
+                        420,
+                        170
+                    ],
+                    [
+                        424,
+                        163
+                    ],
+                    [
+                        426,
+                        152
+                    ],
+                    [
+                        420,
+                        142
+                    ],
+                    [
+                        406,
+                        140
+                    ],
+                    [
+                        399,
+                        146
+                    ],
+                    [
+                        397,
+                        151
+                    ],
+                    [
+                        397,
+                        166
+                    ],
+                    [
+                        393,
+                        175
+                    ],
+                    [
+                        392,
+                        188
+                    ],
+                    [
+                        394,
+                        190
+                    ],
+                    [
+                        403,
+                        188
+                    ],
+                    [
+                        407,
+                        191
+                    ],
+                    [
+                        412,
+                        191
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150103387,
+            "classId": 6532748,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:54.093Z",
+            "updatedAt": "2024-03-01T12:54:54.093Z",
+            "tags": [],
+            "classTitle": "trash metal",
+            "points": {
+                "exterior": [
+                    [
+                        392,
+                        140
+                    ],
+                    [
+                        426,
+                        191
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

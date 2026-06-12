@@ -1,0 +1,90 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18738283,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 132,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:51.303Z",
+            "updatedAt": "2024-03-01T12:58:51.303Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150115219,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:51.304Z",
+            "updatedAt": "2024-03-01T12:58:51.304Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        137,
+                        239
+                    ],
+                    [
+                        139,
+                        236
+                    ],
+                    [
+                        133,
+                        233
+                    ],
+                    [
+                        131,
+                        233
+                    ],
+                    [
+                        127,
+                        238
+                    ],
+                    [
+                        129,
+                        239
+                    ],
+                    [
+                        137,
+                        239
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150115220,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:51.304Z",
+            "updatedAt": "2024-03-01T12:58:51.304Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        127,
+                        233
+                    ],
+                    [
+                        139,
+                        239
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,182 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18738726,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 369,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:22.113Z",
+            "updatedAt": "2024-03-01T12:59:22.113Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150116817,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:22.113Z",
+            "updatedAt": "2024-03-01T12:59:22.113Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        147,
+                        191
+                    ],
+                    [
+                        150,
+                        188
+                    ],
+                    [
+                        149,
+                        174
+                    ],
+                    [
+                        147,
+                        172
+                    ],
+                    [
+                        138,
+                        171
+                    ],
+                    [
+                        132,
+                        167
+                    ],
+                    [
+                        128,
+                        167
+                    ],
+                    [
+                        123,
+                        164
+                    ],
+                    [
+                        118,
+                        164
+                    ],
+                    [
+                        115,
+                        166
+                    ],
+                    [
+                        109,
+                        159
+                    ],
+                    [
+                        109,
+                        149
+                    ],
+                    [
+                        106,
+                        145
+                    ],
+                    [
+                        100,
+                        146
+                    ],
+                    [
+                        96,
+                        143
+                    ],
+                    [
+                        87,
+                        144
+                    ],
+                    [
+                        68,
+                        163
+                    ],
+                    [
+                        68,
+                        170
+                    ],
+                    [
+                        72,
+                        173
+                    ],
+                    [
+                        80,
+                        173
+                    ],
+                    [
+                        82,
+                        175
+                    ],
+                    [
+                        87,
+                        175
+                    ],
+                    [
+                        91,
+                        178
+                    ],
+                    [
+                        98,
+                        177
+                    ],
+                    [
+                        102,
+                        180
+                    ],
+                    [
+                        111,
+                        179
+                    ],
+                    [
+                        117,
+                        184
+                    ],
+                    [
+                        122,
+                        185
+                    ],
+                    [
+                        133,
+                        191
+                    ],
+                    [
+                        147,
+                        191
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150116818,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:59:22.114Z",
+            "updatedAt": "2024-03-01T12:59:22.114Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        68,
+                        143
+                    ],
+                    [
+                        150,
+                        191
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

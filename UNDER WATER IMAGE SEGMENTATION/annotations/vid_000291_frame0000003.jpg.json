@@ -1,0 +1,170 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734275,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 291,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:10.771Z",
+            "updatedAt": "2024-03-01T12:54:10.771Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150101249,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:10.771Z",
+            "updatedAt": "2024-03-01T12:54:10.771Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        274
+                    ],
+                    [
+                        5,
+                        269
+                    ],
+                    [
+                        8,
+                        263
+                    ],
+                    [
+                        17,
+                        254
+                    ],
+                    [
+                        23,
+                        244
+                    ],
+                    [
+                        27,
+                        224
+                    ],
+                    [
+                        32,
+                        214
+                    ],
+                    [
+                        46,
+                        200
+                    ],
+                    [
+                        54,
+                        198
+                    ],
+                    [
+                        61,
+                        199
+                    ],
+                    [
+                        71,
+                        203
+                    ],
+                    [
+                        81,
+                        216
+                    ],
+                    [
+                        94,
+                        224
+                    ],
+                    [
+                        108,
+                        238
+                    ],
+                    [
+                        113,
+                        247
+                    ],
+                    [
+                        113,
+                        259
+                    ],
+                    [
+                        106,
+                        269
+                    ],
+                    [
+                        95,
+                        273
+                    ],
+                    [
+                        81,
+                        290
+                    ],
+                    [
+                        70,
+                        300
+                    ],
+                    [
+                        64,
+                        308
+                    ],
+                    [
+                        57,
+                        322
+                    ],
+                    [
+                        56,
+                        327
+                    ],
+                    [
+                        49,
+                        337
+                    ],
+                    [
+                        35,
+                        352
+                    ],
+                    [
+                        25,
+                        359
+                    ],
+                    [
+                        0,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101250,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:10.771Z",
+            "updatedAt": "2024-03-01T12:54:10.771Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        198
+                    ],
+                    [
+                        113,
+                        359
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

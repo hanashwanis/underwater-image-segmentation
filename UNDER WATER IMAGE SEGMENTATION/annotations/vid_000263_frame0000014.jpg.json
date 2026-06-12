@@ -1,0 +1,158 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734465,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 263,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:23.587Z",
+            "updatedAt": "2024-03-01T12:54:23.587Z"
+        }
+    ],
+    "size": {
+        "height": 360,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150101866,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:23.588Z",
+            "updatedAt": "2024-03-01T12:54:23.588Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        235,
+                        94
+                    ],
+                    [
+                        237,
+                        92
+                    ],
+                    [
+                        244,
+                        90
+                    ],
+                    [
+                        256,
+                        88
+                    ],
+                    [
+                        313,
+                        88
+                    ],
+                    [
+                        321,
+                        86
+                    ],
+                    [
+                        322,
+                        85
+                    ],
+                    [
+                        322,
+                        75
+                    ],
+                    [
+                        319,
+                        70
+                    ],
+                    [
+                        316,
+                        70
+                    ],
+                    [
+                        310,
+                        54
+                    ],
+                    [
+                        304,
+                        44
+                    ],
+                    [
+                        288,
+                        44
+                    ],
+                    [
+                        267,
+                        46
+                    ],
+                    [
+                        262,
+                        48
+                    ],
+                    [
+                        220,
+                        50
+                    ],
+                    [
+                        212,
+                        56
+                    ],
+                    [
+                        213,
+                        58
+                    ],
+                    [
+                        219,
+                        63
+                    ],
+                    [
+                        222,
+                        72
+                    ],
+                    [
+                        222,
+                        81
+                    ],
+                    [
+                        218,
+                        90
+                    ],
+                    [
+                        222,
+                        93
+                    ],
+                    [
+                        235,
+                        94
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101867,
+            "classId": 6532753,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:23.588Z",
+            "updatedAt": "2024-03-01T12:54:23.588Z",
+            "tags": [],
+            "classTitle": "trash unknown instance",
+            "points": {
+                "exterior": [
+                    [
+                        212,
+                        44
+                    ],
+                    [
+                        322,
+                        94
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

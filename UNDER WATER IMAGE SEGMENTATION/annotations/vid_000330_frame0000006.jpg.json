@@ -1,0 +1,162 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18734295,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 330,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:10.784Z",
+            "updatedAt": "2024-03-01T12:54:10.784Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150101318,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:10.784Z",
+            "updatedAt": "2024-03-01T12:54:10.784Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        156,
+                        103
+                    ],
+                    [
+                        160,
+                        102
+                    ],
+                    [
+                        164,
+                        98
+                    ],
+                    [
+                        178,
+                        96
+                    ],
+                    [
+                        191,
+                        92
+                    ],
+                    [
+                        195,
+                        88
+                    ],
+                    [
+                        194,
+                        76
+                    ],
+                    [
+                        192,
+                        73
+                    ],
+                    [
+                        214,
+                        65
+                    ],
+                    [
+                        217,
+                        62
+                    ],
+                    [
+                        217,
+                        59
+                    ],
+                    [
+                        214,
+                        55
+                    ],
+                    [
+                        209,
+                        55
+                    ],
+                    [
+                        194,
+                        60
+                    ],
+                    [
+                        193,
+                        58
+                    ],
+                    [
+                        182,
+                        58
+                    ],
+                    [
+                        172,
+                        54
+                    ],
+                    [
+                        157,
+                        54
+                    ],
+                    [
+                        142,
+                        60
+                    ],
+                    [
+                        131,
+                        70
+                    ],
+                    [
+                        129,
+                        79
+                    ],
+                    [
+                        137,
+                        90
+                    ],
+                    [
+                        138,
+                        94
+                    ],
+                    [
+                        147,
+                        103
+                    ],
+                    [
+                        156,
+                        103
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150101319,
+            "classId": 6532738,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:54:10.785Z",
+            "updatedAt": "2024-03-01T12:54:10.785Z",
+            "tags": [],
+            "classTitle": "plant",
+            "points": {
+                "exterior": [
+                    [
+                        129,
+                        54
+                    ],
+                    [
+                        217,
+                        103
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

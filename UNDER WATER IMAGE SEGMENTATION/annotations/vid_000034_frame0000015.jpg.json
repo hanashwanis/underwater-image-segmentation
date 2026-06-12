@@ -1,0 +1,166 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18735884,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 34,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:00.282Z",
+            "updatedAt": "2024-03-01T12:56:00.282Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150106720,
+            "classId": 6532756,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:00.283Z",
+            "updatedAt": "2024-03-01T12:56:00.283Z",
+            "tags": [],
+            "classTitle": "trash tarp",
+            "points": {
+                "exterior": [
+                    [
+                        32,
+                        224
+                    ],
+                    [
+                        41,
+                        222
+                    ],
+                    [
+                        46,
+                        202
+                    ],
+                    [
+                        53,
+                        191
+                    ],
+                    [
+                        54,
+                        186
+                    ],
+                    [
+                        44,
+                        180
+                    ],
+                    [
+                        33,
+                        177
+                    ],
+                    [
+                        30,
+                        173
+                    ],
+                    [
+                        25,
+                        172
+                    ],
+                    [
+                        24,
+                        169
+                    ],
+                    [
+                        16,
+                        169
+                    ],
+                    [
+                        11,
+                        165
+                    ],
+                    [
+                        21,
+                        152
+                    ],
+                    [
+                        24,
+                        136
+                    ],
+                    [
+                        19,
+                        127
+                    ],
+                    [
+                        15,
+                        128
+                    ],
+                    [
+                        10,
+                        125
+                    ],
+                    [
+                        6,
+                        125
+                    ],
+                    [
+                        3,
+                        123
+                    ],
+                    [
+                        4,
+                        120
+                    ],
+                    [
+                        2,
+                        118
+                    ],
+                    [
+                        0,
+                        120
+                    ],
+                    [
+                        0,
+                        217
+                    ],
+                    [
+                        16,
+                        221
+                    ],
+                    [
+                        25,
+                        221
+                    ],
+                    [
+                        32,
+                        224
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150106721,
+            "classId": 6532756,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:00.284Z",
+            "updatedAt": "2024-03-01T12:56:00.284Z",
+            "tags": [],
+            "classTitle": "trash tarp",
+            "points": {
+                "exterior": [
+                    [
+                        0,
+                        118
+                    ],
+                    [
+                        54,
+                        224
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

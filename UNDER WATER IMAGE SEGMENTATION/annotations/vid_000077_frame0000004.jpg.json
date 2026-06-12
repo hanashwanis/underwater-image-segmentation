@@ -1,0 +1,284 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18737587,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 77,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:02.218Z",
+            "updatedAt": "2024-03-01T12:58:02.218Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150112704,
+            "classId": 6532756,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:02.219Z",
+            "updatedAt": "2024-03-01T12:58:02.219Z",
+            "tags": [],
+            "classTitle": "trash tarp",
+            "points": {
+                "exterior": [
+                    [
+                        242,
+                        124
+                    ],
+                    [
+                        244,
+                        122
+                    ],
+                    [
+                        246,
+                        111
+                    ],
+                    [
+                        250,
+                        109
+                    ],
+                    [
+                        257,
+                        107
+                    ],
+                    [
+                        264,
+                        110
+                    ],
+                    [
+                        270,
+                        110
+                    ],
+                    [
+                        282,
+                        105
+                    ],
+                    [
+                        298,
+                        106
+                    ],
+                    [
+                        302,
+                        105
+                    ],
+                    [
+                        304,
+                        103
+                    ],
+                    [
+                        306,
+                        99
+                    ],
+                    [
+                        305,
+                        95
+                    ],
+                    [
+                        293,
+                        90
+                    ],
+                    [
+                        292,
+                        87
+                    ],
+                    [
+                        293,
+                        73
+                    ],
+                    [
+                        289,
+                        65
+                    ],
+                    [
+                        280,
+                        64
+                    ],
+                    [
+                        257,
+                        77
+                    ],
+                    [
+                        249,
+                        76
+                    ],
+                    [
+                        247,
+                        78
+                    ],
+                    [
+                        247,
+                        83
+                    ],
+                    [
+                        251,
+                        91
+                    ],
+                    [
+                        240,
+                        92
+                    ],
+                    [
+                        236,
+                        97
+                    ],
+                    [
+                        239,
+                        100
+                    ],
+                    [
+                        244,
+                        103
+                    ],
+                    [
+                        239,
+                        107
+                    ],
+                    [
+                        237,
+                        112
+                    ],
+                    [
+                        237,
+                        122
+                    ],
+                    [
+                        240,
+                        124
+                    ],
+                    [
+                        242,
+                        124
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150112705,
+            "classId": 6532756,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:02.220Z",
+            "updatedAt": "2024-03-01T12:58:02.220Z",
+            "tags": [],
+            "classTitle": "trash tarp",
+            "points": {
+                "exterior": [
+                    [
+                        236,
+                        64
+                    ],
+                    [
+                        306,
+                        124
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150112706,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:02.221Z",
+            "updatedAt": "2024-03-01T12:58:02.221Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        202,
+                        260
+                    ],
+                    [
+                        205,
+                        257
+                    ],
+                    [
+                        212,
+                        256
+                    ],
+                    [
+                        322,
+                        258
+                    ],
+                    [
+                        384,
+                        258
+                    ],
+                    [
+                        387,
+                        256
+                    ],
+                    [
+                        423,
+                        258
+                    ],
+                    [
+                        443,
+                        257
+                    ],
+                    [
+                        447,
+                        263
+                    ],
+                    [
+                        447,
+                        265
+                    ],
+                    [
+                        451,
+                        268
+                    ],
+                    [
+                        451,
+                        269
+                    ],
+                    [
+                        203,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150112707,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:58:02.221Z",
+            "updatedAt": "2024-03-01T12:58:02.221Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        202,
+                        256
+                    ],
+                    [
+                        451,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,90 @@
+{
+    "description": "",
+    "tags": [
+        {
+            "id": 18736414,
+            "tagId": 31183,
+            "name": "video id",
+            "value": 114,
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:37.839Z",
+            "updatedAt": "2024-03-01T12:56:37.839Z"
+        }
+    ],
+    "size": {
+        "height": 270,
+        "width": 480
+    },
+    "objects": [
+        {
+            "id": 150108639,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "polygon",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:37.840Z",
+            "updatedAt": "2024-03-01T12:56:37.840Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        212,
+                        267
+                    ],
+                    [
+                        219,
+                        263
+                    ],
+                    [
+                        237,
+                        263
+                    ],
+                    [
+                        242,
+                        266
+                    ],
+                    [
+                        242,
+                        268
+                    ],
+                    [
+                        239,
+                        269
+                    ],
+                    [
+                        213,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 150108640,
+            "classId": 6532737,
+            "objectId": null,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2024-03-01T12:56:37.840Z",
+            "updatedAt": "2024-03-01T12:56:37.840Z",
+            "tags": [],
+            "classTitle": "rov",
+            "points": {
+                "exterior": [
+                    [
+                        212,
+                        263
+                    ],
+                    [
+                        242,
+                        269
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}
